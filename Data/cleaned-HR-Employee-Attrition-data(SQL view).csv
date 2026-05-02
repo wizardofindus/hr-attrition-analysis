@@ -1,0 +1,1001 @@
+age,gender,department,job_role,monthlyincome,salary_level,yearsatcompany,tenure_group,jobsatisfaction,worklifebalance,attrition_flag,age_group
+41,Female,Sales,"Sales Executive",5993,Medium,6,6-10,4,1,1,"36-45"
+49,Male,"Research & Development","Research Scientist",5130,Medium,10,6-10,2,3,0,"46+"
+37,Male,"Research & Development","Laboratory Technician",2090,Low,0,,3,3,1,"36-45"
+33,Female,"Research & Development","Research Scientist",2909,Low,8,6-10,3,3,0,"26-35"
+27,Male,"Research & Development","Laboratory Technician",3468,Low,2,0-2,2,3,0,"26-35"
+32,Male,"Research & Development","Laboratory Technician",3068,Low,7,6-10,4,2,0,"26-35"
+59,Female,"Research & Development","Laboratory Technician",2670,Low,1,0-2,1,2,0,"46+"
+30,Male,"Research & Development","Laboratory Technician",2693,Low,1,0-2,3,3,0,"26-35"
+38,Male,"Research & Development","Manufacturing Director",9526,High,9,6-10,3,3,0,"36-45"
+36,Male,"Research & Development","Healthcare Representative",5237,Medium,7,6-10,3,2,0,"36-45"
+35,Male,"Research & Development","Laboratory Technician",2426,Low,5,3-5,2,3,0,"26-35"
+29,Female,"Research & Development","Laboratory Technician",4193,Medium,9,6-10,3,3,0,"26-35"
+31,Male,"Research & Development","Research Scientist",2911,Low,5,3-5,3,2,0,"26-35"
+34,Male,"Research & Development","Laboratory Technician",2661,Low,2,0-2,4,3,0,"26-35"
+28,Male,"Research & Development","Laboratory Technician",2028,Low,4,3-5,3,3,1,"26-35"
+29,Female,"Research & Development","Manufacturing Director",9980,High,10,6-10,1,3,0,"26-35"
+32,Male,"Research & Development","Research Scientist",3298,Low,6,6-10,2,2,0,"26-35"
+22,Male,"Research & Development","Laboratory Technician",2935,Low,1,0-2,4,2,0,"18-25"
+53,Female,Sales,Manager,15427,High,25,10+,4,3,0,"46+"
+38,Male,"Research & Development","Research Scientist",3944,Medium,3,3-5,4,3,0,"36-45"
+24,Female,"Research & Development","Manufacturing Director",4011,Medium,4,3-5,3,2,0,"18-25"
+36,Male,Sales,"Sales Representative",3407,Low,5,3-5,1,3,1,"36-45"
+34,Female,"Research & Development","Research Director",11994,High,12,10+,2,3,0,"26-35"
+21,Male,"Research & Development","Research Scientist",1232,Low,0,,4,3,0,"18-25"
+34,Male,"Research & Development","Research Scientist",2960,Low,4,3-5,1,3,1,"26-35"
+53,Female,"Research & Development",Manager,19094,High,14,10+,3,2,0,"46+"
+32,Female,"Research & Development","Research Scientist",3919,Medium,10,6-10,1,3,1,"26-35"
+42,Male,Sales,"Sales Executive",6825,High,9,6-10,2,3,0,"36-45"
+44,Female,"Research & Development","Healthcare Representative",10248,High,22,10+,4,3,0,"36-45"
+46,Female,Sales,Manager,18947,High,2,0-2,1,2,0,"46+"
+33,Male,"Research & Development","Laboratory Technician",2496,Low,1,0-2,4,3,0,"26-35"
+44,Male,"Research & Development","Healthcare Representative",6465,Medium,4,3-5,4,4,0,"36-45"
+30,Male,"Research & Development","Laboratory Technician",2206,Low,10,6-10,3,3,0,"26-35"
+39,Male,Sales,"Sales Representative",2086,Low,1,0-2,4,4,1,"36-45"
+24,Male,"Research & Development","Research Scientist",2293,Low,2,0-2,4,2,1,"18-25"
+43,Female,"Research & Development","Research Scientist",2645,Low,5,3-5,3,2,0,"36-45"
+50,Male,Sales,"Sales Representative",2683,Low,3,3-5,3,3,1,"46+"
+35,Female,Sales,"Sales Representative",2014,Low,2,0-2,4,3,0,"26-35"
+36,Female,"Research & Development","Research Scientist",3419,Low,1,0-2,1,4,0,"36-45"
+33,Female,Sales,"Sales Executive",5376,Medium,5,3-5,1,3,0,"26-35"
+35,Male,"Research & Development","Laboratory Technician",1951,Low,1,0-2,4,3,0,"26-35"
+27,Female,"Research & Development","Laboratory Technician",2341,Low,1,0-2,1,3,0,"26-35"
+26,Male,"Research & Development","Laboratory Technician",2293,Low,1,0-2,3,2,1,"26-35"
+27,Male,Sales,"Sales Executive",8726,High,9,6-10,3,3,0,"26-35"
+30,Female,"Research & Development","Laboratory Technician",4011,Medium,12,10+,4,3,0,"26-35"
+41,Female,"Research & Development","Research Director",19545,High,22,10+,3,3,1,"36-45"
+34,Male,Sales,"Sales Executive",4568,Medium,9,6-10,3,3,0,"26-35"
+37,Male,"Research & Development","Research Scientist",3022,Low,1,0-2,2,3,0,"36-45"
+46,Male,Sales,"Sales Executive",5772,Medium,9,6-10,4,3,0,"46+"
+35,Male,"Research & Development","Laboratory Technician",2269,Low,1,0-2,4,3,0,"26-35"
+48,Male,"Research & Development","Laboratory Technician",5381,Medium,1,0-2,3,3,1,"46+"
+28,Male,"Research & Development","Laboratory Technician",3441,Low,2,0-2,3,2,1,"26-35"
+44,Female,Sales,"Sales Executive",5454,Medium,4,3-5,1,2,0,"36-45"
+35,Male,"Research & Development","Healthcare Representative",9884,High,4,3-5,1,3,0,"26-35"
+26,Female,Sales,"Sales Executive",4157,Medium,2,0-2,4,2,0,"26-35"
+33,Female,"Research & Development","Research Director",13458,High,15,10+,4,3,0,"26-35"
+35,Male,Sales,"Sales Executive",9069,High,9,6-10,1,2,0,"26-35"
+35,Female,"Research & Development","Laboratory Technician",4014,Medium,2,0-2,1,3,0,"26-35"
+31,Male,"Research & Development","Laboratory Technician",5915,Medium,7,6-10,4,2,0,"26-35"
+37,Male,"Research & Development","Manufacturing Director",5993,Medium,7,6-10,3,4,0,"36-45"
+32,Male,"Research & Development","Manufacturing Director",6162,Medium,9,6-10,4,3,0,"26-35"
+38,Female,"Research & Development","Laboratory Technician",2406,Low,10,6-10,4,3,0,"36-45"
+50,Female,"Research & Development","Research Director",18740,High,27,10+,3,2,0,"46+"
+59,Female,Sales,"Sales Executive",7637,High,21,10+,1,2,0,"46+"
+36,Female,"Research & Development","Healthcare Representative",10096,High,17,10+,3,3,0,"36-45"
+55,Female,"Research & Development",Manager,14756,High,5,3-5,3,3,0,"46+"
+36,Male,"Research & Development","Manufacturing Director",6499,Medium,6,6-10,2,3,0,"36-45"
+45,Male,"Research & Development","Research Scientist",9724,High,1,0-2,1,3,0,"36-45"
+35,Male,"Research & Development","Research Scientist",2194,Low,3,3-5,1,2,0,"26-35"
+36,Male,"Research & Development","Research Scientist",3388,Low,1,0-2,3,2,1,"36-45"
+59,Female,Sales,"Sales Executive",5473,Medium,4,3-5,3,2,0,"46+"
+29,Male,"Research & Development","Research Scientist",2703,Low,5,3-5,2,3,0,"26-35"
+31,Male,"Research & Development","Research Scientist",2501,Low,1,0-2,2,3,0,"26-35"
+32,Male,"Research & Development","Research Scientist",6220,Medium,10,6-10,2,3,0,"26-35"
+36,Female,"Research & Development","Laboratory Technician",3038,Low,1,0-2,4,3,0,"36-45"
+31,Female,"Research & Development","Manufacturing Director",4424,Medium,11,10+,4,3,0,"26-35"
+35,Male,Sales,"Sales Executive",4312,Medium,15,10+,1,3,0,"26-35"
+45,Male,"Research & Development","Research Director",13245,High,0,,1,4,0,"36-45"
+37,Male,"Research & Development","Research Director",13664,High,5,3-5,3,4,0,"36-45"
+46,Male,"Human Resources","Human Resources",5021,Medium,4,3-5,2,3,0,"46+"
+30,Male,"Research & Development","Laboratory Technician",5126,Medium,10,6-10,4,2,0,"26-35"
+35,Male,"Research & Development","Research Scientist",2859,Low,6,6-10,3,3,0,"26-35"
+55,Male,Sales,"Sales Executive",10239,High,1,0-2,4,3,0,"46+"
+38,Female,"Research & Development","Research Scientist",5329,Medium,13,10+,4,3,0,"36-45"
+34,Male,"Research & Development","Manufacturing Director",4325,Medium,5,3-5,2,3,0,"26-35"
+56,Male,"Research & Development","Manufacturing Director",7260,High,6,6-10,4,2,0,"46+"
+23,Male,Sales,"Sales Representative",2322,Low,0,,1,3,0,"18-25"
+51,Male,"Research & Development","Laboratory Technician",2075,Low,4,3-5,4,3,0,"46+"
+30,Male,"Research & Development","Healthcare Representative",4152,Medium,11,10+,4,3,0,"26-35"
+46,Male,Sales,"Sales Executive",9619,High,9,6-10,4,3,1,"46+"
+40,Male,"Research & Development","Healthcare Representative",13503,High,22,10+,2,2,0,"36-45"
+51,Male,Sales,"Sales Executive",5441,Medium,10,6-10,4,1,0,"46+"
+30,Female,Sales,"Sales Executive",5209,Medium,11,10+,2,2,0,"26-35"
+46,Male,"Research & Development","Healthcare Representative",10673,High,10,6-10,1,2,0,"46+"
+32,Male,Sales,"Sales Executive",5010,Medium,11,10+,3,3,0,"26-35"
+54,Female,"Research & Development","Research Director",13549,High,4,3-5,3,1,0,"46+"
+24,Female,Sales,"Sales Executive",4999,Medium,3,3-5,3,2,0,"18-25"
+28,Male,Sales,"Sales Executive",4221,Medium,5,3-5,3,4,0,"26-35"
+58,Male,Sales,"Sales Executive",13872,High,37,10+,3,2,0,"46+"
+44,Male,"Research & Development","Laboratory Technician",2042,Low,3,3-5,2,4,0,"36-45"
+37,Male,"Human Resources","Human Resources",2073,Low,3,3-5,1,3,1,"36-45"
+32,Male,"Research & Development","Research Scientist",2956,Low,1,0-2,1,3,0,"26-35"
+20,Female,"Research & Development","Laboratory Technician",2926,Low,1,0-2,4,3,1,"18-25"
+34,Female,"Research & Development","Research Scientist",4809,Medium,16,10+,3,3,0,"26-35"
+37,Male,"Research & Development","Healthcare Representative",5163,Medium,1,0-2,4,4,0,"36-45"
+59,Female,"Human Resources",Manager,18844,High,3,3-5,4,3,0,"46+"
+50,Female,"Research & Development","Research Director",18172,High,8,6-10,2,2,0,"46+"
+25,Male,Sales,"Sales Executive",5744,Medium,6,6-10,3,3,1,"18-25"
+25,Male,"Research & Development","Research Scientist",2889,Low,2,0-2,4,3,0,"18-25"
+22,Female,"Research & Development","Laboratory Technician",2871,Low,0,,4,3,0,"18-25"
+51,Female,"Research & Development","Healthcare Representative",7484,High,13,10+,1,2,0,"46+"
+34,Male,"Research & Development","Laboratory Technician",6074,Medium,9,6-10,3,3,1,"26-35"
+54,Female,"Human Resources",Manager,17328,High,5,3-5,4,3,0,"46+"
+24,Male,"Research & Development","Laboratory Technician",2774,Low,5,3-5,3,3,0,"18-25"
+34,Female,"Research & Development","Research Scientist",4505,Medium,1,0-2,2,3,0,"26-35"
+37,Male,Sales,"Sales Executive",7428,High,5,3-5,4,3,0,"36-45"
+34,Female,"Research & Development",Manager,11631,High,11,10+,1,3,0,"26-35"
+36,Female,Sales,"Sales Executive",9738,High,9,6-10,4,3,0,"36-45"
+36,Female,"Research & Development","Laboratory Technician",2835,Low,1,0-2,4,3,0,"36-45"
+43,Male,Sales,Manager,16959,High,25,10+,4,4,0,"36-45"
+30,Male,"Research & Development","Research Scientist",2613,Low,10,6-10,3,2,0,"26-35"
+33,Male,Sales,"Sales Executive",6146,Medium,7,6-10,2,4,0,"26-35"
+56,Female,"Research & Development","Research Scientist",4963,Medium,5,3-5,2,3,1,"46+"
+51,Male,"Research & Development","Research Director",19537,High,20,10+,3,3,0,"46+"
+31,Male,Sales,"Sales Executive",6172,Medium,7,6-10,3,2,1,"26-35"
+26,Female,"Research & Development","Research Scientist",2368,Low,5,3-5,2,2,0,"26-35"
+58,Female,"Research & Development","Healthcare Representative",10312,High,40,10+,4,2,1,"46+"
+19,Male,Sales,"Sales Representative",1675,Low,0,,3,2,1,"18-25"
+22,Male,"Research & Development","Laboratory Technician",2523,Low,2,0-2,4,3,0,"18-25"
+49,Female,"Research & Development","Manufacturing Director",6567,High,15,10+,1,2,0,"46+"
+43,Female,"Research & Development","Research Scientist",4739,Medium,3,3-5,3,3,0,"36-45"
+50,Female,Sales,"Sales Executive",9208,High,2,0-2,4,3,0,"46+"
+31,Female,Sales,"Sales Executive",4559,Medium,2,0-2,3,3,1,"26-35"
+41,Male,Sales,"Sales Executive",8189,High,9,6-10,3,3,0,"36-45"
+26,Female,"Human Resources","Human Resources",2942,Low,8,6-10,3,3,0,"26-35"
+36,Male,"Research & Development","Manufacturing Director",4941,Medium,3,3-5,2,3,0,"36-45"
+51,Male,"Research & Development","Manufacturing Director",10650,High,4,3-5,4,3,1,"46+"
+39,Female,Sales,"Sales Executive",5902,Medium,15,10+,3,4,0,"36-45"
+25,Male,Sales,"Sales Executive",8639,High,2,0-2,3,3,0,"18-25"
+30,Male,"Human Resources","Human Resources",6347,Medium,11,10+,4,1,0,"26-35"
+32,Female,"Research & Development","Laboratory Technician",4200,Medium,5,3-5,1,4,1,"26-35"
+45,Male,"Research & Development","Research Scientist",3452,Low,6,6-10,4,2,0,"36-45"
+38,Female,"Research & Development","Research Scientist",4317,Medium,3,3-5,3,3,0,"36-45"
+30,Female,"Research & Development","Research Scientist",2632,Low,5,3-5,3,2,0,"26-35"
+32,Male,Sales,"Sales Executive",4668,Medium,8,6-10,4,4,0,"26-35"
+30,Female,"Research & Development","Research Scientist",3204,Low,3,3-5,1,3,0,"26-35"
+30,Male,"Research & Development","Laboratory Technician",2720,Low,5,3-5,4,3,0,"26-35"
+41,Male,"Research & Development",Manager,17181,High,7,6-10,1,2,0,"36-45"
+41,Male,"Research & Development","Laboratory Technician",2238,Low,5,3-5,1,3,0,"36-45"
+19,Female,"Research & Development","Laboratory Technician",1483,Low,1,0-2,2,3,0,"18-25"
+40,Female,"Research & Development","Research Scientist",5605,Medium,20,10+,2,3,0,"36-45"
+35,Male,Sales,"Sales Executive",7295,High,10,6-10,2,3,0,"26-35"
+53,Male,Sales,"Sales Representative",2306,Low,7,6-10,3,1,0,"46+"
+45,Male,"Research & Development","Laboratory Technician",2348,Low,17,10+,2,1,0,"36-45"
+32,Female,Sales,"Sales Executive",8998,High,9,6-10,4,3,0,"26-35"
+29,Male,"Research & Development","Manufacturing Director",4319,Medium,10,6-10,3,3,0,"26-35"
+51,Male,"Research & Development","Manufacturing Director",6132,Medium,1,0-2,3,3,0,"46+"
+58,Female,"Research & Development","Research Scientist",3346,Low,1,0-2,2,2,0,"46+"
+40,Male,Sales,"Sales Executive",10855,High,12,10+,4,2,0,"36-45"
+34,Female,Sales,"Sales Representative",2231,Low,4,3-5,3,3,0,"26-35"
+22,Male,"Research & Development","Research Scientist",2323,Low,2,0-2,4,3,0,"18-25"
+27,Male,"Research & Development","Research Scientist",2024,Low,2,0-2,2,1,0,"26-35"
+28,Male,"Research & Development","Research Scientist",2713,Low,5,3-5,4,1,0,"26-35"
+57,Male,"Research & Development","Healthcare Representative",9439,High,5,3-5,4,1,0,"46+"
+27,Male,"Research & Development","Research Scientist",2566,Low,1,0-2,3,2,0,"26-35"
+50,Female,"Research & Development",Manager,19926,High,5,3-5,2,3,0,"46+"
+41,Male,"Research & Development","Research Scientist",2451,Low,9,6-10,3,3,0,"36-45"
+30,Female,Sales,"Sales Executive",9419,High,10,6-10,4,3,0,"26-35"
+38,Female,Sales,"Sales Executive",8686,High,8,6-10,4,4,0,"36-45"
+32,Male,"Research & Development","Research Scientist",3038,Low,5,3-5,3,3,0,"26-35"
+27,Male,"Research & Development","Research Scientist",3058,Low,5,3-5,2,2,0,"26-35"
+19,Female,Sales,"Sales Representative",2325,Low,0,,1,4,1,"18-25"
+36,Male,"Research & Development","Laboratory Technician",2088,Low,8,6-10,2,2,0,"36-45"
+30,Male,"Research & Development","Laboratory Technician",3072,Low,12,10+,1,3,0,"26-35"
+45,Female,Sales,"Sales Executive",5006,Medium,5,3-5,1,4,0,"36-45"
+56,Female,"Research & Development","Research Scientist",4257,Medium,2,0-2,1,3,0,"46+"
+33,Male,"Research & Development","Research Scientist",2500,Low,3,3-5,4,4,0,"26-35"
+19,Male,"Research & Development","Laboratory Technician",1102,Low,1,0-2,4,2,1,"18-25"
+46,Female,Sales,"Sales Executive",10453,High,24,10+,1,3,0,"46+"
+38,Female,"Research & Development","Laboratory Technician",2288,Low,2,0-2,4,3,0,"36-45"
+31,Female,"Research & Development","Research Scientist",3929,Medium,4,3-5,4,3,0,"26-35"
+34,Female,"Research & Development","Research Scientist",2311,Low,3,3-5,2,3,0,"26-35"
+41,Female,Sales,"Sales Representative",3140,Low,4,3-5,2,2,1,"36-45"
+50,Male,"Research & Development","Laboratory Technician",3690,Medium,3,3-5,3,2,0,"46+"
+53,Female,"Research & Development","Manufacturing Director",4450,Medium,4,3-5,1,3,0,"46+"
+33,Female,"Research & Development","Research Scientist",2756,Low,8,6-10,2,3,0,"26-35"
+40,Female,"Research & Development",Manager,19033,High,20,10+,3,3,0,"36-45"
+55,Male,"Research & Development","Research Director",18722,High,24,10+,2,3,0,"46+"
+34,Male,"Research & Development","Manufacturing Director",9547,High,10,6-10,3,2,0,"26-35"
+51,Female,"Research & Development","Healthcare Representative",13734,High,7,6-10,2,3,0,"46+"
+52,Male,"Research & Development",Manager,19999,High,33,10+,3,3,0,"46+"
+27,Female,"Research & Development","Research Scientist",2279,Low,7,6-10,2,2,0,"26-35"
+35,Male,"Research & Development","Manufacturing Director",5916,Medium,1,0-2,3,3,1,"26-35"
+43,Male,"Research & Development","Research Scientist",2089,Low,5,3-5,4,4,0,"36-45"
+45,Male,"Research & Development",Manager,16792,High,20,10+,4,3,0,"36-45"
+37,Male,"Research & Development","Research Scientist",3564,Low,8,6-10,1,2,0,"36-45"
+35,Female,"Research & Development","Laboratory Technician",4425,Medium,6,6-10,2,3,0,"26-35"
+42,Female,"Research & Development","Manufacturing Director",5265,Medium,5,3-5,3,3,0,"36-45"
+38,Male,"Research & Development","Manufacturing Director",6553,High,1,0-2,3,3,0,"36-45"
+38,Male,"Research & Development","Manufacturing Director",6261,Medium,7,6-10,4,1,0,"36-45"
+27,Male,"Research & Development","Manufacturing Director",4298,Medium,2,0-2,1,3,0,"26-35"
+49,Male,"Research & Development","Manufacturing Director",6804,High,7,6-10,4,3,0,"46+"
+34,Male,"Research & Development","Research Scientist",3815,Medium,5,3-5,3,4,0,"26-35"
+40,Male,"Research & Development","Laboratory Technician",2741,Low,7,6-10,4,4,0,"36-45"
+38,Male,"Research & Development","Healthcare Representative",6673,High,1,0-2,1,3,1,"36-45"
+29,Female,Sales,"Sales Executive",7639,High,10,6-10,4,2,1,"26-35"
+22,Male,"Research & Development","Research Scientist",2328,Low,4,3-5,2,2,0,"18-25"
+36,Female,"Research & Development","Laboratory Technician",2153,Low,8,6-10,4,3,0,"36-45"
+40,Male,"Research & Development","Healthcare Representative",4876,Medium,3,3-5,4,1,0,"36-45"
+46,Male,"Research & Development","Healthcare Representative",9396,High,4,3-5,1,3,0,"46+"
+32,Male,Sales,"Sales Executive",10400,High,14,10+,4,2,1,"26-35"
+30,Male,"Research & Development","Manufacturing Director",8474,High,11,10+,3,3,0,"26-35"
+27,Female,Sales,"Sales Executive",9981,High,7,6-10,3,3,0,"26-35"
+51,Male,"Research & Development","Research Director",12490,High,10,6-10,2,1,0,"46+"
+30,Female,"Research & Development","Research Scientist",2657,Low,5,3-5,1,3,1,"26-35"
+41,Female,Sales,Manager,13591,High,1,0-2,4,3,0,"36-45"
+30,Female,Sales,"Sales Executive",6696,High,6,6-10,1,2,1,"26-35"
+29,Male,"Research & Development","Research Scientist",2058,Low,6,6-10,3,2,1,"26-35"
+45,Female,Sales,"Sales Executive",8865,High,19,10+,4,3,0,"36-45"
+54,Female,Sales,"Sales Executive",5940,Medium,6,6-10,1,3,0,"46+"
+36,Male,"Research & Development","Laboratory Technician",5914,Medium,13,10+,2,4,0,"36-45"
+33,Female,"Research & Development","Research Scientist",2622,Low,3,3-5,2,3,0,"26-35"
+37,Male,"Research & Development","Research Director",12185,High,10,6-10,4,3,0,"36-45"
+38,Male,Sales,"Sales Executive",10609,High,16,10+,3,2,0,"36-45"
+31,Male,"Research & Development","Manufacturing Director",4345,Medium,5,3-5,3,3,0,"26-35"
+59,Male,"Research & Development","Research Scientist",2177,Low,1,0-2,4,3,0,"46+"
+37,Male,Sales,"Sales Representative",2793,Low,9,6-10,4,3,0,"36-45"
+29,Female,Sales,"Sales Executive",7918,High,11,10+,4,3,0,"26-35"
+35,Female,Sales,"Sales Executive",8789,High,10,6-10,3,4,0,"26-35"
+29,Male,"Research & Development","Research Scientist",2389,Low,4,3-5,4,2,1,"26-35"
+52,Female,"Research & Development","Laboratory Technician",3212,Low,2,0-2,4,2,0,"46+"
+42,Male,"Research & Development",Manager,19232,High,22,10+,4,3,0,"36-45"
+59,Male,"Human Resources","Human Resources",2267,Low,2,0-2,3,2,0,"46+"
+50,Female,Sales,Manager,19517,High,7,6-10,4,2,0,"46+"
+33,Male,"Research & Development","Laboratory Technician",2436,Low,5,3-5,4,1,1,"26-35"
+43,Female,Sales,Manager,16064,High,17,10+,4,3,0,"36-45"
+33,Female,"Research & Development","Laboratory Technician",2707,Low,9,6-10,1,4,1,"26-35"
+52,Male,Sales,Manager,19068,High,33,10+,3,4,0,"46+"
+32,Female,Sales,"Sales Representative",3931,Medium,4,3-5,2,3,0,"26-35"
+32,Male,"Research & Development","Laboratory Technician",3730,Medium,3,3-5,3,1,1,"26-35"
+39,Female,"Research & Development","Laboratory Technician",2232,Low,3,3-5,3,3,0,"36-45"
+32,Male,Sales,"Sales Executive",4465,Medium,3,3-5,4,3,0,"26-35"
+41,Male,"Research & Development","Research Scientist",3072,Low,1,0-2,1,2,0,"36-45"
+40,Male,"Research & Development","Research Scientist",3319,Low,9,6-10,4,3,0,"36-45"
+45,Male,"Research & Development",Manager,19202,High,24,10+,4,3,0,"36-45"
+31,Male,"Research & Development","Research Director",13675,High,2,0-2,3,3,0,"26-35"
+33,Female,"Research & Development","Research Scientist",2911,Low,2,0-2,4,2,0,"26-35"
+34,Male,"Research & Development","Manufacturing Director",5957,Medium,11,10+,1,3,0,"26-35"
+37,Female,"Research & Development","Research Scientist",3920,Medium,3,3-5,1,2,0,"36-45"
+45,Male,"Research & Development","Manufacturing Director",6434,Medium,3,3-5,3,3,0,"36-45"
+37,Male,"Research & Development","Manufacturing Director",10048,High,1,0-2,3,3,1,"36-45"
+39,Female,"Research & Development","Healthcare Representative",10938,High,19,10+,3,3,0,"36-45"
+29,Male,"Research & Development","Research Scientist",2340,Low,6,6-10,4,3,0,"26-35"
+42,Female,"Research & Development","Research Scientist",6545,High,3,3-5,1,3,0,"36-45"
+29,Male,Sales,"Sales Executive",6931,High,3,3-5,4,3,0,"26-35"
+25,Female,"Research & Development","Manufacturing Director",4898,Medium,4,3-5,3,3,0,"18-25"
+42,Female,"Research & Development","Laboratory Technician",2593,Low,9,6-10,1,3,0,"36-45"
+40,Male,"Research & Development","Research Director",19436,High,21,10+,3,3,0,"36-45"
+51,Male,"Research & Development","Research Scientist",2723,Low,1,0-2,4,2,0,"46+"
+31,Male,"Research & Development","Laboratory Technician",3479,Low,5,3-5,2,4,1,"26-35"
+32,Male,"Research & Development","Laboratory Technician",2794,Low,5,3-5,2,1,0,"26-35"
+38,Male,Sales,"Sales Executive",5249,Medium,8,6-10,4,3,0,"36-45"
+32,Male,"Research & Development","Laboratory Technician",2176,Low,6,6-10,1,3,0,"26-35"
+46,Female,Sales,Manager,16872,High,7,6-10,2,2,0,"46+"
+28,Male,"Research & Development","Laboratory Technician",3485,Low,0,,3,1,1,"26-35"
+29,Male,Sales,"Sales Executive",6644,High,0,,2,3,0,"26-35"
+31,Male,"Research & Development","Healthcare Representative",5582,Medium,9,6-10,4,3,0,"26-35"
+25,Male,"Research & Development","Healthcare Representative",4000,Medium,6,6-10,1,3,0,"18-25"
+45,Male,"Research & Development","Healthcare Representative",13496,High,20,10+,4,3,0,"36-45"
+36,Male,"Research & Development","Laboratory Technician",3210,Low,15,10+,4,3,0,"36-45"
+55,Male,"Research & Development",Manager,19045,High,36,10+,1,3,0,"46+"
+47,Male,"Research & Development",Manager,11849,High,10,6-10,2,2,1,"46+"
+28,Male,"Research & Development","Research Scientist",2070,Low,5,3-5,4,2,0,"26-35"
+37,Male,Sales,"Sales Executive",6502,Medium,5,3-5,4,4,0,"36-45"
+21,Male,"Research & Development","Research Scientist",3230,Low,3,3-5,3,4,0,"18-25"
+37,Female,"Research & Development","Research Director",13603,High,5,3-5,4,3,0,"36-45"
+35,Female,"Research & Development",Manager,11996,High,7,6-10,2,2,0,"26-35"
+38,Female,Sales,"Sales Executive",5605,Medium,8,6-10,1,3,0,"36-45"
+26,Female,"Research & Development","Manufacturing Director",6397,Medium,6,6-10,2,1,0,"26-35"
+50,Male,"Research & Development","Research Director",19144,High,10,6-10,2,2,0,"46+"
+53,Male,"Research & Development","Research Director",17584,High,5,3-5,3,2,0,"46+"
+42,Male,Sales,"Sales Executive",4907,Medium,20,10+,3,3,0,"36-45"
+29,Male,Sales,"Sales Executive",4554,Medium,10,6-10,4,2,0,"26-35"
+55,Male,"Research & Development","Laboratory Technician",5415,Medium,10,6-10,4,3,0,"46+"
+26,Male,"Research & Development","Healthcare Representative",4741,Medium,5,3-5,1,3,0,"26-35"
+37,Female,"Research & Development","Research Scientist",2115,Low,17,10+,4,3,0,"36-45"
+44,Male,"Research & Development","Laboratory Technician",3161,Low,1,0-2,3,1,1,"36-45"
+38,Male,"Research & Development","Healthcare Representative",5745,Medium,2,0-2,4,3,0,"36-45"
+26,Male,"Research & Development","Laboratory Technician",2373,Low,3,3-5,2,3,1,"26-35"
+28,Female,"Research & Development","Research Scientist",3310,Low,5,3-5,4,3,0,"26-35"
+49,Female,"Research & Development","Research Director",18665,High,3,3-5,1,3,0,"46+"
+36,Male,"Research & Development","Research Scientist",4485,Medium,8,6-10,2,3,0,"36-45"
+31,Female,Sales,"Sales Representative",2789,Low,2,0-2,2,2,0,"26-35"
+26,Male,Sales,"Sales Executive",5828,Medium,8,6-10,4,3,1,"26-35"
+37,Male,"Research & Development","Research Scientist",2326,Low,4,3-5,4,2,0,"36-45"
+42,Female,Sales,"Sales Executive",13525,High,20,10+,2,4,0,"36-45"
+18,Male,"Research & Development","Laboratory Technician",1420,Low,0,,3,3,1,""
+35,Male,Sales,"Sales Executive",8020,High,11,10+,2,2,0,"26-35"
+36,Male,"Research & Development","Laboratory Technician",3688,Medium,1,0-2,4,3,0,"36-45"
+51,Male,"Research & Development","Manufacturing Director",5482,Medium,4,3-5,2,3,0,"46+"
+41,Male,Sales,Manager,16015,High,22,10+,2,3,0,"36-45"
+18,Female,Sales,"Sales Representative",1200,Low,0,,3,3,0,""
+28,Male,"Research & Development","Healthcare Representative",5661,Medium,8,6-10,1,3,0,"26-35"
+31,Male,Sales,"Sales Executive",6929,High,8,6-10,4,2,0,"26-35"
+39,Male,"Research & Development","Healthcare Representative",9613,High,18,10+,4,2,0,"36-45"
+36,Female,"Research & Development","Laboratory Technician",5674,Medium,9,6-10,2,3,0,"36-45"
+32,Male,Sales,"Sales Executive",5484,Medium,13,10+,3,2,0,"26-35"
+38,Female,"Research & Development","Research Director",12061,High,10,6-10,2,3,0,"36-45"
+58,Male,"Research & Development","Healthcare Representative",5660,Medium,5,3-5,3,3,0,"46+"
+31,Male,"Research & Development","Research Scientist",4821,Medium,5,3-5,4,3,0,"26-35"
+31,Male,"Human Resources","Human Resources",6410,Medium,2,0-2,1,3,0,"26-35"
+45,Male,"Research & Development","Laboratory Technician",5210,Medium,24,10+,1,3,0,"36-45"
+31,Male,"Research & Development","Research Scientist",2695,Low,2,0-2,4,1,0,"26-35"
+33,Female,"Research & Development",Manager,11878,High,10,6-10,2,3,0,"26-35"
+39,Male,"Research & Development",Manager,17068,High,21,10+,1,3,0,"36-45"
+43,Female,"Research & Development","Laboratory Technician",2455,Low,8,6-10,4,3,0,"36-45"
+49,Female,"Research & Development","Healthcare Representative",13964,High,7,6-10,3,3,0,"46+"
+52,Male,"Research & Development","Research Scientist",4941,Medium,8,6-10,2,2,1,"46+"
+27,Female,"Research & Development","Research Scientist",2478,Low,4,3-5,2,2,0,"26-35"
+32,Female,Sales,"Sales Executive",5228,Medium,13,10+,2,3,0,"26-35"
+27,Male,Sales,"Sales Executive",4478,Medium,5,3-5,3,3,0,"26-35"
+31,Male,Sales,"Sales Executive",7547,High,7,6-10,4,3,0,"26-35"
+32,Female,"Research & Development","Research Scientist",5055,Medium,7,6-10,4,2,0,"26-35"
+28,Male,"Research & Development","Research Scientist",3464,Low,3,3-5,4,2,1,"26-35"
+30,Female,"Research & Development","Research Scientist",5775,Medium,10,6-10,4,3,0,"26-35"
+31,Female,"Research & Development","Manufacturing Director",8943,High,10,6-10,3,3,0,"26-35"
+39,Male,"Research & Development",Manager,19272,High,21,10+,4,3,0,"36-45"
+39,Female,Sales,"Sales Executive",5238,Medium,1,0-2,3,2,1,"36-45"
+33,Male,Sales,"Sales Executive",4682,Medium,7,6-10,4,2,0,"26-35"
+47,Male,"Research & Development","Research Director",18300,High,3,3-5,3,3,0,"46+"
+43,Female,"Research & Development","Laboratory Technician",5257,Medium,9,6-10,3,4,0,"36-45"
+27,Male,Sales,"Sales Executive",6349,Medium,5,3-5,2,3,0,"26-35"
+54,Female,"Research & Development","Research Scientist",4869,Medium,4,3-5,3,2,0,"46+"
+43,Female,"Research & Development","Healthcare Representative",9985,High,1,0-2,1,2,0,"36-45"
+45,Male,"Research & Development","Research Scientist",3697,Medium,10,6-10,4,3,0,"36-45"
+40,Male,Sales,"Sales Executive",7457,High,4,3-5,4,2,0,"36-45"
+29,Male,"Research & Development","Laboratory Technician",2119,Low,7,6-10,1,2,1,"26-35"
+29,Male,"Research & Development","Laboratory Technician",3983,Medium,3,3-5,4,3,0,"26-35"
+30,Female,Sales,"Sales Executive",6118,Medium,10,6-10,3,3,0,"26-35"
+27,Female,Sales,"Sales Executive",6214,Medium,8,6-10,2,3,0,"26-35"
+37,Male,"Research & Development","Manufacturing Director",6347,Medium,6,6-10,4,2,0,"36-45"
+38,Male,"Research & Development","Research Director",11510,High,11,10+,4,3,0,"36-45"
+31,Female,"Research & Development","Manufacturing Director",7143,High,11,10+,4,2,0,"26-35"
+29,Female,Sales,"Sales Executive",8268,High,7,6-10,2,3,0,"26-35"
+35,Male,"Research & Development","Manufacturing Director",8095,High,16,10+,2,3,0,"26-35"
+23,Male,"Research & Development","Research Scientist",2904,Low,4,3-5,4,2,0,"18-25"
+41,Male,"Research & Development","Manufacturing Director",6032,Medium,5,3-5,2,3,0,"36-45"
+47,Male,Sales,"Sales Representative",2976,Low,0,,3,3,0,"46+"
+42,Female,"Research & Development","Research Director",15992,High,1,0-2,4,3,0,"36-45"
+29,Male,Sales,"Sales Executive",4649,Medium,4,3-5,3,2,0,"26-35"
+42,Male,"Human Resources","Human Resources",2696,Low,3,3-5,3,3,0,"36-45"
+32,Female,"Research & Development","Laboratory Technician",2370,Low,8,6-10,2,3,0,"26-35"
+48,Female,Sales,Manager,12504,High,0,,3,1,0,"46+"
+37,Male,"Research & Development","Research Scientist",5974,Medium,7,6-10,1,3,0,"36-45"
+30,Female,Sales,"Sales Executive",4736,Medium,2,0-2,3,4,0,"26-35"
+26,Male,Sales,"Sales Executive",5296,Medium,8,6-10,3,3,0,"26-35"
+42,Male,"Research & Development","Healthcare Representative",6781,High,1,0-2,4,3,0,"36-45"
+21,Female,Sales,"Sales Representative",2174,Low,3,3-5,2,3,1,"18-25"
+36,Female,Sales,"Sales Executive",6653,High,1,0-2,4,3,0,"36-45"
+36,Male,Sales,"Sales Executive",9699,High,13,10+,4,3,0,"36-45"
+57,Male,"Research & Development","Healthcare Representative",6755,High,3,3-5,3,3,0,"46+"
+40,Female,"Research & Development","Laboratory Technician",2213,Low,7,6-10,3,3,0,"36-45"
+21,Male,Sales,"Sales Representative",2610,Low,3,3-5,4,2,0,"18-25"
+33,Female,Sales,"Sales Representative",2851,Low,1,0-2,3,3,1,"26-35"
+37,Female,"Research & Development","Laboratory Technician",3452,Low,5,3-5,1,3,0,"36-45"
+46,Female,"Research & Development","Manufacturing Director",5258,Medium,1,0-2,3,4,0,"46+"
+41,Male,Sales,"Sales Executive",9355,High,8,6-10,2,3,1,"36-45"
+50,Male,"Research & Development","Healthcare Representative",10496,High,4,3-5,4,3,0,"46+"
+40,Male,Sales,"Sales Executive",6380,Medium,6,6-10,3,3,1,"36-45"
+31,Male,"Research & Development","Research Scientist",2657,Low,2,0-2,2,3,0,"26-35"
+21,Female,Sales,"Sales Representative",2716,Low,1,0-2,2,3,1,"18-25"
+29,Male,"Research & Development","Research Scientist",2201,Low,3,3-5,4,3,0,"26-35"
+35,Male,"Research & Development","Healthcare Representative",6540,High,1,0-2,2,3,0,"26-35"
+27,Male,"Research & Development","Laboratory Technician",3816,Medium,5,3-5,2,3,0,"26-35"
+28,Male,Sales,"Sales Executive",5253,Medium,7,6-10,4,3,0,"26-35"
+49,Male,"Research & Development","Healthcare Representative",10965,High,5,3-5,3,3,0,"46+"
+51,Female,Sales,"Sales Executive",4936,Medium,7,6-10,4,2,0,"46+"
+36,Female,"Research & Development","Research Scientist",2543,Low,2,0-2,3,3,0,"36-45"
+34,Male,Sales,"Sales Executive",5304,Medium,5,3-5,4,2,1,"26-35"
+55,Female,"Research & Development",Manager,16659,High,5,3-5,4,3,0,"46+"
+24,Female,Sales,"Sales Executive",4260,Medium,5,3-5,3,4,0,"18-25"
+30,Male,Sales,"Sales Representative",2476,Low,1,0-2,2,3,0,"26-35"
+26,Male,"Research & Development","Research Scientist",3102,Low,6,6-10,1,3,1,"26-35"
+22,Female,"Research & Development","Research Scientist",2244,Low,2,0-2,2,3,0,"18-25"
+36,Male,Sales,"Sales Executive",7596,High,10,6-10,3,3,0,"36-45"
+30,Male,"Research & Development","Research Scientist",2285,Low,1,0-2,4,3,1,"26-35"
+37,Female,"Research & Development","Laboratory Technician",3034,Low,18,10+,1,2,0,"36-45"
+40,Female,Sales,"Sales Executive",5715,Medium,5,3-5,2,3,0,"36-45"
+42,Female,"Research & Development","Laboratory Technician",2576,Low,5,3-5,1,3,0,"36-45"
+37,Male,"Research & Development","Manufacturing Director",4197,Medium,1,0-2,2,2,0,"36-45"
+43,Male,"Research & Development","Research Director",14336,High,25,10+,2,3,0,"36-45"
+40,Female,"Research & Development","Laboratory Technician",3448,Low,1,0-2,3,3,0,"36-45"
+54,Male,"Research & Development","Research Director",19406,High,4,3-5,1,2,0,"46+"
+34,Female,Sales,"Sales Executive",6538,High,3,3-5,3,3,0,"26-35"
+31,Female,"Research & Development","Manufacturing Director",4306,Medium,13,10+,1,1,0,"26-35"
+43,Male,"Research & Development","Laboratory Technician",2258,Low,3,3-5,4,3,0,"36-45"
+43,Female,"Research & Development","Healthcare Representative",4522,Medium,5,3-5,3,3,0,"36-45"
+25,Female,Sales,"Sales Executive",4487,Medium,5,3-5,4,3,0,"18-25"
+37,Female,"Research & Development","Research Scientist",4449,Medium,13,10+,3,3,0,"36-45"
+31,Male,"Research & Development","Laboratory Technician",2218,Low,4,3-5,1,3,0,"26-35"
+39,Male,"Research & Development",Manager,19197,High,21,10+,3,3,0,"36-45"
+56,Female,Sales,"Sales Executive",13212,High,7,6-10,1,2,0,"46+"
+30,Female,Sales,"Sales Executive",6577,High,5,3-5,3,3,0,"26-35"
+41,Male,Sales,"Sales Executive",8392,High,10,6-10,1,3,0,"36-45"
+28,Male,"Research & Development","Laboratory Technician",4558,Medium,10,6-10,1,3,0,"26-35"
+25,Male,"Research & Development","Laboratory Technician",4031,Medium,2,0-2,1,3,1,"18-25"
+52,Male,"Research & Development","Manufacturing Director",7969,High,5,3-5,3,3,0,"46+"
+45,Male,"Research & Development","Research Scientist",2654,Low,2,0-2,4,2,0,"36-45"
+52,Female,"Research & Development",Manager,16555,High,5,3-5,4,1,0,"46+"
+42,Female,"Research & Development","Research Scientist",4556,Medium,5,3-5,3,3,0,"36-45"
+30,Female,"Research & Development","Manufacturing Director",6091,Medium,5,3-5,4,3,0,"26-35"
+60,Female,"Research & Development",Manager,19566,High,29,10+,1,1,0,"46+"
+46,Female,"Research & Development","Manufacturing Director",4810,Medium,10,6-10,3,2,0,"46+"
+42,Female,"Research & Development","Healthcare Representative",4523,Medium,6,6-10,4,4,0,"36-45"
+24,Female,Sales,"Sales Representative",3202,Low,5,3-5,2,3,1,"18-25"
+34,Female,Sales,"Sales Representative",2351,Low,2,0-2,3,2,1,"26-35"
+38,Male,"Research & Development","Laboratory Technician",1702,Low,1,0-2,4,3,0,"36-45"
+40,Female,Sales,Manager,18041,High,20,10+,3,3,0,"36-45"
+26,Female,"Research & Development","Research Scientist",2886,Low,3,3-5,4,1,0,"26-35"
+30,Male,"Research & Development","Laboratory Technician",2097,Low,5,3-5,4,1,0,"26-35"
+29,Male,"Research & Development","Research Director",11935,High,10,6-10,3,3,0,"26-35"
+29,Female,"Research & Development","Research Scientist",2546,Low,2,0-2,2,4,1,"26-35"
+19,Male,"Human Resources","Human Resources",2564,Low,1,0-2,4,4,1,"18-25"
+30,Female,Sales,"Sales Executive",8412,High,9,6-10,1,3,0,"26-35"
+57,Male,Sales,Manager,14118,High,1,0-2,4,2,0,"46+"
+50,Male,"Research & Development",Manager,17046,High,27,10+,3,3,0,"46+"
+30,Female,"Research & Development","Laboratory Technician",2564,Low,11,10+,4,2,0,"26-35"
+60,Female,Sales,"Sales Executive",10266,High,18,10+,1,4,0,"46+"
+47,Female,"Research & Development","Manufacturing Director",5070,Medium,5,3-5,4,3,0,"46+"
+46,Male,"Research & Development","Research Director",17861,High,3,3-5,3,1,0,"46+"
+35,Male,"Research & Development","Laboratory Technician",4230,Medium,5,3-5,3,3,0,"26-35"
+54,Female,"Research & Development","Laboratory Technician",3780,Medium,1,0-2,3,3,0,"46+"
+34,Male,"Research & Development","Research Scientist",2768,Low,7,6-10,3,3,0,"26-35"
+46,Female,Sales,"Sales Executive",9071,High,3,3-5,4,3,0,"46+"
+31,Male,"Research & Development","Manufacturing Director",10648,High,13,10+,2,4,0,"26-35"
+33,Male,"Research & Development",Manager,13610,High,7,6-10,3,4,1,"26-35"
+33,Male,"Research & Development","Laboratory Technician",3408,Low,4,3-5,4,3,1,"26-35"
+30,Male,Sales,"Sales Representative",2983,Low,3,3-5,2,3,0,"26-35"
+35,Male,"Research & Development","Healthcare Representative",7632,High,8,6-10,3,3,0,"26-35"
+31,Male,"Research & Development","Healthcare Representative",9824,High,1,0-2,3,3,1,"26-35"
+34,Female,"Human Resources","Human Resources",9950,High,3,3-5,1,3,1,"26-35"
+42,Male,"Research & Development","Laboratory Technician",2093,Low,2,0-2,3,3,0,"36-45"
+36,Male,Sales,"Sales Executive",9980,High,10,6-10,4,2,0,"36-45"
+22,Male,"Research & Development","Laboratory Technician",3894,Medium,2,0-2,3,3,1,"18-25"
+48,Female,Sales,"Sales Executive",4051,Medium,9,6-10,4,3,0,"46+"
+55,Female,Sales,Manager,16835,High,10,6-10,2,3,0,"46+"
+41,Male,Sales,"Sales Executive",6230,Medium,14,10+,4,3,0,"36-45"
+35,Male,Sales,"Sales Executive",4717,Medium,11,10+,3,3,0,"26-35"
+40,Female,"Research & Development","Manufacturing Director",13237,High,20,10+,3,3,0,"36-45"
+39,Female,"Research & Development","Laboratory Technician",3755,Medium,8,6-10,3,3,0,"36-45"
+31,Male,Sales,"Sales Executive",6582,High,6,6-10,4,4,0,"26-35"
+42,Male,"Research & Development","Manufacturing Director",7406,High,10,6-10,1,2,0,"36-45"
+45,Male,Sales,"Sales Executive",4805,Medium,8,6-10,2,4,0,"36-45"
+26,Female,"Human Resources","Human Resources",2741,Low,7,6-10,3,2,1,"26-35"
+29,Male,"Research & Development","Manufacturing Director",4262,Medium,3,3-5,4,4,0,"26-35"
+33,Female,"Research & Development","Research Director",16184,High,6,6-10,3,3,0,"26-35"
+31,Male,Sales,Manager,11557,High,5,3-5,4,2,0,"26-35"
+18,Male,Sales,"Sales Representative",1878,Low,0,,2,3,1,""
+40,Male,Sales,"Sales Executive",10932,High,1,0-2,1,3,0,"36-45"
+41,Female,"Research & Development","Healthcare Representative",6811,High,8,6-10,3,3,0,"36-45"
+26,Male,Sales,"Sales Executive",4306,Medium,0,,3,3,0,"26-35"
+35,Female,Sales,"Sales Executive",4859,Medium,5,3-5,3,3,0,"26-35"
+34,Male,Sales,"Sales Executive",5337,Medium,10,6-10,4,3,0,"26-35"
+26,Male,"Research & Development","Laboratory Technician",2340,Low,1,0-2,4,1,1,"26-35"
+37,Female,"Research & Development","Manufacturing Director",7491,High,6,6-10,4,4,0,"36-45"
+46,Female,"Research & Development","Healthcare Representative",10527,High,2,0-2,3,2,0,"46+"
+41,Female,Sales,Manager,16595,High,18,10+,1,3,0,"36-45"
+37,Male,Sales,"Sales Executive",8834,High,9,6-10,2,3,0,"36-45"
+52,Male,"Research & Development","Research Scientist",5577,Medium,10,6-10,1,3,0,"46+"
+32,Male,Sales,"Sales Executive",4707,Medium,4,3-5,3,3,1,"26-35"
+24,Male,Sales,"Sales Representative",2400,Low,2,0-2,4,3,0,"18-25"
+38,Female,"Research & Development","Healthcare Representative",9824,High,1,0-2,3,3,0,"36-45"
+37,Female,"Research & Development","Manufacturing Director",6447,Medium,6,6-10,2,2,0,"36-45"
+49,Male,"Research & Development","Research Director",19502,High,31,10+,3,3,0,"46+"
+24,Male,"Research & Development","Research Scientist",2725,Low,6,6-10,4,3,0,"18-25"
+26,Male,Sales,"Sales Executive",6272,Medium,5,3-5,2,4,0,"26-35"
+24,Male,"Research & Development","Laboratory Technician",2127,Low,1,0-2,2,3,0,"18-25"
+50,Male,"Human Resources",Manager,18200,High,32,10+,2,3,0,"46+"
+25,Male,Sales,"Sales Representative",2096,Low,7,6-10,3,3,0,"18-25"
+24,Female,"Research & Development","Laboratory Technician",2886,Low,6,6-10,3,3,1,"18-25"
+30,Male,Sales,"Sales Representative",2033,Low,1,0-2,1,4,1,"26-35"
+34,Male,"Research & Development","Research Scientist",3622,Low,6,6-10,4,3,0,"26-35"
+31,Male,Sales,"Sales Executive",4233,Medium,3,3-5,1,1,1,"26-35"
+35,Male,"Research & Development","Laboratory Technician",3681,Medium,3,3-5,4,3,0,"26-35"
+31,Male,Sales,"Sales Executive",5460,Medium,7,6-10,4,4,0,"26-35"
+27,Female,"Research & Development","Research Scientist",2187,Low,5,3-5,3,2,0,"26-35"
+37,Male,Sales,"Sales Executive",9602,High,3,3-5,3,2,0,"36-45"
+20,Female,"Research & Development","Research Scientist",2836,Low,1,0-2,2,4,0,"18-25"
+42,Female,"Research & Development","Healthcare Representative",4089,Medium,10,6-10,4,3,0,"36-45"
+43,Male,"Research & Development","Research Director",16627,High,1,0-2,4,2,0,"36-45"
+38,Female,"Research & Development","Research Scientist",2619,Low,0,,1,2,0,"36-45"
+43,Male,"Research & Development","Laboratory Technician",5679,Medium,8,6-10,3,3,0,"36-45"
+48,Female,"Research & Development",Manager,15402,High,3,3-5,1,1,0,"46+"
+44,Female,"Human Resources","Human Resources",5985,Medium,2,0-2,3,4,0,"36-45"
+34,Female,Sales,"Sales Representative",2579,Low,8,6-10,3,3,0,"26-35"
+27,Male,Sales,"Sales Representative",3041,Low,4,3-5,1,3,1,"26-35"
+21,Male,Sales,"Sales Representative",3447,Low,3,3-5,3,3,0,"18-25"
+44,Male,"Research & Development",Manager,19513,High,2,0-2,4,4,0,"36-45"
+22,Male,"Research & Development","Research Scientist",2773,Low,2,0-2,3,3,0,"18-25"
+33,Male,Sales,"Sales Executive",7104,High,5,3-5,3,3,0,"26-35"
+32,Female,"Research & Development","Research Scientist",6322,Medium,6,6-10,4,2,0,"26-35"
+30,Female,"Research & Development","Research Scientist",2083,Low,1,0-2,3,3,0,"26-35"
+53,Female,Sales,"Sales Executive",8381,High,14,10+,1,4,0,"46+"
+34,Male,"Research & Development","Research Scientist",2691,Low,10,6-10,4,2,0,"26-35"
+45,Female,Sales,"Sales Executive",4286,Medium,1,0-2,1,3,1,"36-45"
+26,Female,"Research & Development","Laboratory Technician",2659,Low,3,3-5,4,3,0,"26-35"
+37,Male,"Research & Development","Manufacturing Director",9434,High,10,6-10,3,3,0,"36-45"
+29,Female,Sales,"Sales Executive",5561,Medium,6,6-10,3,2,0,"26-35"
+35,Male,"Research & Development","Research Scientist",6646,High,17,10+,4,3,0,"26-35"
+33,Male,"Research & Development","Healthcare Representative",7725,High,13,10+,4,1,0,"26-35"
+54,Male,"Human Resources","Human Resources",10725,High,9,6-10,2,4,0,"46+"
+36,Male,"Research & Development","Manufacturing Director",8847,High,3,3-5,2,3,0,"36-45"
+27,Male,"Research & Development","Research Scientist",2045,Low,4,3-5,4,3,0,"26-35"
+20,Male,"Research & Development","Research Scientist",1009,Low,1,0-2,3,3,1,"18-25"
+33,Male,"Research & Development","Research Scientist",3348,Low,10,6-10,1,3,1,"26-35"
+35,Male,"Research & Development","Laboratory Technician",1281,Low,1,0-2,3,3,0,"26-35"
+23,Male,"Research & Development","Research Scientist",2819,Low,3,3-5,1,4,0,"18-25"
+25,Male,Sales,"Sales Executive",4851,Medium,3,3-5,2,3,0,"18-25"
+38,Female,Sales,"Sales Executive",4028,Medium,7,6-10,4,3,0,"36-45"
+29,Male,"Research & Development","Research Scientist",2720,Low,10,6-10,4,3,0,"26-35"
+48,Male,Sales,"Sales Executive",8120,High,2,0-2,2,3,0,"46+"
+27,Female,Sales,"Sales Executive",4647,Medium,6,6-10,4,3,0,"26-35"
+37,Male,"Research & Development","Research Scientist",4680,Medium,1,0-2,4,3,0,"36-45"
+50,Male,"Research & Development","Laboratory Technician",3221,Low,20,10+,3,3,0,"46+"
+34,Female,"Research & Development","Healthcare Representative",8621,High,8,6-10,2,4,0,"26-35"
+24,Female,Sales,"Sales Executive",4577,Medium,2,0-2,3,3,1,"18-25"
+39,Female,"Research & Development","Healthcare Representative",4553,Medium,20,10+,3,3,0,"36-45"
+32,Male,Sales,"Sales Executive",5396,Medium,10,6-10,4,2,0,"26-35"
+50,Male,Sales,"Sales Executive",6796,High,4,3-5,3,3,1,"46+"
+38,Female,"Research & Development","Healthcare Representative",7625,High,9,6-10,4,2,0,"36-45"
+27,Female,"Research & Development","Manufacturing Director",7412,High,9,6-10,1,3,0,"26-35"
+32,Female,"Research & Development","Research Director",11159,High,7,6-10,4,3,0,"26-35"
+47,Male,Sales,"Sales Executive",4960,Medium,7,6-10,1,3,0,"46+"
+40,Male,Sales,"Sales Executive",10475,High,18,10+,1,3,0,"36-45"
+53,Male,"Research & Development","Research Director",14814,High,5,3-5,3,3,0,"46+"
+41,Male,"Human Resources",Manager,19141,High,21,10+,4,2,0,"36-45"
+60,Male,Sales,"Sales Executive",5405,Medium,2,0-2,1,3,0,"46+"
+27,Male,"Research & Development","Manufacturing Director",8793,High,9,6-10,1,2,0,"26-35"
+41,Male,"Human Resources",Manager,19189,High,22,10+,3,3,0,"36-45"
+50,Male,Sales,"Sales Representative",3875,Medium,2,0-2,2,3,0,"46+"
+28,Female,"Research & Development","Research Scientist",2216,Low,7,6-10,2,3,1,"26-35"
+36,Female,"Research & Development","Research Director",11713,High,8,6-10,1,3,0,"36-45"
+38,Female,"Research & Development","Manufacturing Director",7861,High,1,0-2,3,4,0,"36-45"
+44,Male,"Research & Development","Laboratory Technician",3708,Medium,5,3-5,3,3,0,"36-45"
+47,Female,Sales,"Sales Executive",13770,High,22,10+,3,2,0,"46+"
+30,Male,Sales,"Sales Executive",5304,Medium,8,6-10,4,2,0,"26-35"
+29,Male,Sales,"Sales Representative",2642,Low,1,0-2,3,3,0,"26-35"
+42,Male,"Research & Development","Research Scientist",2759,Low,2,0-2,3,3,1,"36-45"
+43,Male,Sales,"Sales Executive",6804,High,2,0-2,4,3,0,"36-45"
+34,Female,"Research & Development","Healthcare Representative",6142,Medium,5,3-5,3,3,0,"26-35"
+23,Male,"Research & Development","Laboratory Technician",2500,Low,4,3-5,1,4,0,"18-25"
+39,Female,"Human Resources","Human Resources",6389,Medium,8,6-10,2,1,0,"36-45"
+56,Male,"Research & Development","Healthcare Representative",11103,High,10,6-10,4,2,0,"46+"
+40,Female,"Research & Development","Research Scientist",2342,Low,4,3-5,4,2,0,"36-45"
+27,Female,"Research & Development","Healthcare Representative",6811,High,7,6-10,1,1,0,"26-35"
+29,Male,Sales,"Sales Representative",2297,Low,2,0-2,2,3,0,"26-35"
+53,Male,"Research & Development","Laboratory Technician",2450,Low,2,0-2,4,3,0,"46+"
+35,Female,"Research & Development","Healthcare Representative",5093,Medium,1,0-2,1,4,0,"26-35"
+32,Male,"Research & Development","Laboratory Technician",5309,Medium,10,6-10,4,3,0,"26-35"
+38,Male,"Research & Development","Research Scientist",3057,Low,1,0-2,3,1,0,"36-45"
+34,Female,"Research & Development","Manufacturing Director",5121,Medium,0,,1,3,0,"26-35"
+52,Male,Sales,Manager,16856,High,34,10+,1,4,0,"46+"
+33,Male,"Research & Development","Research Scientist",2686,Low,10,6-10,4,2,1,"26-35"
+25,Female,Sales,"Sales Executive",6180,Medium,6,6-10,4,2,0,"18-25"
+45,Male,Sales,"Sales Representative",6632,High,8,6-10,3,3,0,"36-45"
+23,Male,"Research & Development","Research Scientist",3505,Low,2,0-2,3,3,0,"18-25"
+47,Female,Sales,"Sales Executive",6397,Medium,5,3-5,3,3,1,"46+"
+34,Male,Sales,"Sales Executive",6274,Medium,6,6-10,4,3,0,"26-35"
+55,Male,"Research & Development",Manager,19859,High,5,3-5,1,3,1,"46+"
+36,Male,Sales,"Sales Executive",7587,High,10,6-10,1,3,0,"36-45"
+52,Male,"Research & Development","Research Scientist",4258,Medium,4,3-5,4,3,0,"46+"
+26,Female,"Research & Development","Laboratory Technician",4364,Medium,2,0-2,4,3,0,"26-35"
+29,Female,"Research & Development","Healthcare Representative",4335,Medium,8,6-10,3,2,0,"26-35"
+26,Male,Sales,"Sales Executive",5326,Medium,4,3-5,1,2,1,"26-35"
+34,Female,"Research & Development","Research Scientist",3280,Low,4,3-5,4,3,0,"26-35"
+54,Female,"Research & Development","Manufacturing Director",5485,Medium,5,3-5,1,3,0,"46+"
+27,Male,Sales,"Sales Executive",4342,Medium,4,3-5,4,3,0,"26-35"
+37,Female,"Research & Development","Research Scientist",2782,Low,5,3-5,1,2,0,"36-45"
+38,Female,"Research & Development","Manufacturing Director",5980,Medium,15,10+,1,3,0,"36-45"
+34,Female,"Research & Development","Research Scientist",4381,Medium,6,6-10,1,3,0,"26-35"
+35,Female,Sales,"Sales Representative",2572,Low,3,3-5,4,2,0,"26-35"
+30,Male,"Research & Development","Laboratory Technician",3833,Medium,2,0-2,3,3,0,"26-35"
+40,Female,"Research & Development","Healthcare Representative",4244,Medium,8,6-10,2,3,0,"36-45"
+34,Female,Sales,"Sales Executive",6500,Medium,3,3-5,1,3,0,"26-35"
+42,Male,"Research & Development",Manager,18430,High,24,10+,4,2,0,"36-45"
+23,Male,"Research & Development","Laboratory Technician",1601,Low,0,,1,3,1,"18-25"
+24,Male,"Research & Development","Laboratory Technician",2694,Low,1,0-2,2,3,0,"18-25"
+52,Female,"Research & Development","Laboratory Technician",3149,Low,5,3-5,3,3,0,"46+"
+50,Male,"Research & Development","Research Director",17639,High,4,3-5,3,3,0,"46+"
+29,Female,"Research & Development","Laboratory Technician",2319,Low,1,0-2,1,3,1,"26-35"
+33,Male,"Research & Development","Research Director",11691,High,13,10+,3,4,0,"26-35"
+33,Female,Sales,"Sales Executive",5324,Medium,3,3-5,1,3,1,"26-35"
+47,Female,"Research & Development",Manager,16752,High,26,10+,4,2,0,"46+"
+36,Female,"Research & Development","Manufacturing Director",5228,Medium,9,6-10,2,3,0,"36-45"
+29,Male,"Research & Development","Research Scientist",2700,Low,10,6-10,3,3,0,"26-35"
+58,Male,"Research & Development","Research Director",19246,High,31,10+,2,3,1,"46+"
+35,Female,"Research & Development","Research Scientist",2506,Low,2,0-2,3,3,0,"26-35"
+42,Female,"Research & Development","Manufacturing Director",6062,Medium,4,3-5,4,3,0,"36-45"
+28,Male,"Research & Development","Research Scientist",4382,Medium,2,0-2,3,2,1,"26-35"
+36,Male,"Human Resources","Human Resources",2143,Low,5,3-5,2,3,0,"36-45"
+32,Female,"Research & Development","Manufacturing Director",6162,Medium,14,10+,3,3,0,"26-35"
+40,Male,"Research & Development","Laboratory Technician",5094,Medium,1,0-2,3,3,0,"36-45"
+30,Female,"Research & Development","Manufacturing Director",6877,High,0,,4,2,0,"26-35"
+45,Female,"Research & Development","Research Scientist",2274,Low,1,0-2,3,3,0,"36-45"
+42,Male,"Research & Development","Manufacturing Director",4434,Medium,9,6-10,2,2,0,"36-45"
+38,Male,"Research & Development","Healthcare Representative",6288,Medium,4,3-5,1,2,0,"36-45"
+34,Female,"Research & Development","Research Scientist",2553,Low,5,3-5,4,3,0,"26-35"
+49,Female,Sales,"Sales Executive",7654,High,9,6-10,4,4,1,"46+"
+55,Male,Sales,"Sales Executive",5160,Medium,9,6-10,4,2,1,"46+"
+43,Male,"Research & Development","Research Director",17159,High,4,3-5,1,3,0,"36-45"
+27,Male,"Research & Development","Research Director",12808,High,9,6-10,4,3,0,"26-35"
+35,Male,"Research & Development","Manufacturing Director",10221,High,8,6-10,3,4,0,"26-35"
+28,Female,Sales,"Sales Executive",4779,Medium,8,6-10,2,3,0,"26-35"
+34,Male,"Human Resources","Human Resources",3737,Medium,3,3-5,4,1,0,"26-35"
+26,Female,"Research & Development","Research Scientist",2366,Low,8,6-10,3,3,1,"26-35"
+27,Male,"Research & Development","Research Scientist",1706,Low,0,,4,2,0,"26-35"
+51,Female,Sales,Manager,16307,High,20,10+,3,2,0,"46+"
+44,Male,"Research & Development","Healthcare Representative",5933,Medium,5,3-5,2,2,0,"36-45"
+25,Male,"Research & Development","Research Scientist",3424,Low,4,3-5,1,2,0,"18-25"
+33,Male,Sales,"Sales Executive",4037,Medium,9,6-10,1,3,0,"26-35"
+35,Female,"Research & Development","Research Scientist",2559,Low,6,6-10,1,2,0,"26-35"
+36,Male,Sales,"Sales Executive",6201,Medium,18,10+,4,2,0,"36-45"
+32,Male,Sales,"Sales Executive",4403,Medium,5,3-5,4,2,0,"26-35"
+30,Male,"Research & Development","Research Scientist",3761,Medium,5,3-5,4,2,0,"26-35"
+53,Female,Sales,"Sales Executive",10934,High,5,3-5,4,3,0,"46+"
+45,Male,Sales,"Sales Executive",10761,High,5,3-5,1,3,0,"36-45"
+32,Female,"Research & Development","Research Scientist",5175,Medium,5,3-5,3,2,0,"26-35"
+52,Female,"Research & Development","Manufacturing Director",13826,High,9,6-10,4,3,0,"46+"
+37,Male,Sales,"Sales Executive",6334,Medium,1,0-2,3,3,0,"36-45"
+28,Male,"Human Resources","Human Resources",4936,Medium,5,3-5,4,3,0,"26-35"
+22,Male,"Research & Development","Manufacturing Director",4775,Medium,2,0-2,4,1,0,"18-25"
+44,Male,"Research & Development","Laboratory Technician",2818,Low,3,3-5,4,2,0,"36-45"
+42,Male,"Research & Development","Research Scientist",2515,Low,2,0-2,4,3,0,"36-45"
+36,Male,"Human Resources","Human Resources",2342,Low,5,3-5,1,3,0,"36-45"
+25,Male,Sales,"Sales Executive",4194,Medium,5,3-5,1,3,0,"18-25"
+35,Female,"Research & Development","Manufacturing Director",10685,High,17,10+,3,3,0,"26-35"
+35,Female,"Research & Development","Research Scientist",2022,Low,10,6-10,2,2,1,"26-35"
+32,Male,"Research & Development","Laboratory Technician",2314,Low,3,3-5,4,3,0,"26-35"
+25,Male,Sales,"Sales Executive",4256,Medium,5,3-5,1,4,0,"18-25"
+49,Female,"Research & Development","Research Scientist",3580,Low,4,3-5,1,3,0,"46+"
+24,Male,"Research & Development","Laboratory Technician",3162,Low,5,3-5,4,2,0,"18-25"
+32,Male,Sales,"Sales Executive",6524,Medium,10,6-10,2,3,0,"26-35"
+38,Male,Sales,"Sales Representative",2899,Low,2,0-2,2,3,0,"36-45"
+42,Female,"Research & Development","Laboratory Technician",5231,Medium,5,3-5,4,2,0,"36-45"
+31,Male,"Research & Development","Research Scientist",2356,Low,6,6-10,4,3,0,"26-35"
+29,Female,Sales,"Sales Representative",2800,Low,3,3-5,3,3,1,"26-35"
+53,Male,Sales,"Sales Executive",11836,High,2,0-2,4,3,0,"46+"
+35,Male,"Research & Development","Manufacturing Director",10903,High,13,10+,2,3,0,"26-35"
+37,Female,Sales,"Sales Representative",2973,Low,5,3-5,4,3,0,"36-45"
+53,Female,"Research & Development","Research Director",14275,High,12,10+,4,3,0,"46+"
+43,Female,"Research & Development","Healthcare Representative",5562,Medium,5,3-5,4,2,0,"36-45"
+47,Female,Sales,"Sales Executive",4537,Medium,7,6-10,4,3,0,"46+"
+37,Male,Sales,"Sales Executive",7642,High,10,6-10,2,3,0,"36-45"
+50,Male,"Research & Development",Manager,17924,High,31,10+,1,3,0,"46+"
+39,Female,"Human Resources","Human Resources",5204,Medium,5,3-5,4,3,0,"36-45"
+33,Male,"Human Resources","Human Resources",2277,Low,4,3-5,2,4,0,"26-35"
+32,Male,"Research & Development","Laboratory Technician",2795,Low,1,0-2,4,1,1,"26-35"
+29,Female,"Research & Development","Laboratory Technician",2532,Low,4,3-5,4,3,0,"26-35"
+44,Male,"Research & Development","Research Scientist",2559,Low,8,6-10,1,3,0,"36-45"
+28,Male,Sales,"Sales Executive",4908,Medium,4,3-5,4,3,0,"26-35"
+58,Male,"Research & Development","Laboratory Technician",2380,Low,1,0-2,4,2,1,"46+"
+43,Female,"Research & Development","Manufacturing Director",4765,Medium,1,0-2,2,4,0,"36-45"
+20,Female,Sales,"Sales Representative",2044,Low,2,0-2,3,2,1,"18-25"
+21,Female,"Research & Development","Research Scientist",2693,Low,1,0-2,4,2,1,"18-25"
+36,Male,"Research & Development","Healthcare Representative",6586,High,16,10+,4,2,0,"36-45"
+47,Female,Sales,"Sales Representative",3294,Low,3,3-5,4,2,0,"46+"
+22,Female,"Research & Development","Manufacturing Director",4171,Medium,3,3-5,3,4,1,"18-25"
+41,Female,"Research & Development","Laboratory Technician",2778,Low,7,6-10,4,2,1,"36-45"
+28,Female,"Research & Development","Research Scientist",2377,Low,2,0-2,3,3,0,"26-35"
+39,Male,"Research & Development","Laboratory Technician",2404,Low,2,0-2,1,1,1,"36-45"
+27,Female,"Research & Development","Research Scientist",2318,Low,1,0-2,3,3,0,"26-35"
+34,Male,"Research & Development","Laboratory Technician",2008,Low,1,0-2,2,3,0,"26-35"
+42,Female,Sales,"Sales Executive",6244,Medium,5,3-5,3,3,0,"36-45"
+33,Male,"Research & Development","Research Scientist",2799,Low,3,3-5,1,3,0,"26-35"
+58,Female,"Research & Development","Healthcare Representative",10552,High,6,6-10,2,3,0,"46+"
+31,Male,Sales,"Sales Representative",2329,Low,7,6-10,3,4,0,"26-35"
+35,Female,"Research & Development","Healthcare Representative",4014,Medium,10,6-10,4,1,0,"26-35"
+49,Female,"Research & Development","Laboratory Technician",7403,High,26,10+,2,2,0,"46+"
+48,Male,"Research & Development","Research Scientist",2259,Low,0,,3,2,0,"46+"
+31,Female,Sales,"Sales Executive",6932,High,9,6-10,3,2,0,"26-35"
+36,Male,"Research & Development","Research Scientist",4678,Medium,6,6-10,4,3,0,"36-45"
+38,Female,"Research & Development","Research Director",13582,High,15,10+,1,3,0,"36-45"
+32,Female,"Research & Development","Laboratory Technician",2332,Low,3,3-5,2,3,0,"26-35"
+25,Male,Sales,"Sales Representative",2413,Low,1,0-2,2,3,1,"18-25"
+40,Male,Sales,"Sales Executive",9705,High,1,0-2,2,2,0,"36-45"
+26,Male,Sales,"Sales Executive",4294,Medium,7,6-10,1,3,0,"26-35"
+41,Male,"Research & Development","Laboratory Technician",4721,Medium,18,10+,1,3,0,"36-45"
+36,Male,"Research & Development","Laboratory Technician",2519,Low,11,10+,3,3,0,"36-45"
+19,Male,Sales,"Sales Representative",2121,Low,1,0-2,2,4,1,"18-25"
+20,Male,"Research & Development","Laboratory Technician",2973,Low,1,0-2,1,3,1,"18-25"
+31,Female,"Research & Development","Healthcare Representative",5855,Medium,9,6-10,4,1,0,"26-35"
+40,Male,"Research & Development","Research Scientist",3617,Low,1,0-2,2,3,0,"36-45"
+32,Female,"Research & Development","Manufacturing Director",6725,High,8,6-10,1,4,0,"26-35"
+36,Male,Sales,"Sales Executive",10325,High,16,10+,4,3,1,"36-45"
+33,Female,"Research & Development","Healthcare Representative",6949,High,5,3-5,4,3,0,"26-35"
+37,Male,Sales,"Sales Executive",10609,High,14,10+,3,1,1,"36-45"
+45,Male,"Research & Development","Laboratory Technician",4447,Medium,9,6-10,2,2,0,"36-45"
+29,Female,Sales,"Sales Representative",2157,Low,3,3-5,4,3,0,"26-35"
+35,Female,Sales,"Sales Executive",4601,Medium,5,3-5,3,3,0,"26-35"
+52,Male,"Research & Development",Manager,17099,High,9,6-10,4,2,0,"46+"
+58,Male,"Research & Development","Research Scientist",2479,Low,1,0-2,3,3,1,"46+"
+53,Male,Sales,Manager,14852,High,17,10+,3,4,0,"46+"
+30,Male,Sales,"Sales Executive",7264,High,8,6-10,3,4,0,"26-35"
+38,Female,Sales,"Sales Executive",5666,Medium,5,3-5,4,3,0,"36-45"
+35,Male,Sales,"Sales Executive",7823,High,10,6-10,4,3,0,"26-35"
+39,Male,Sales,"Sales Executive",7880,High,8,6-10,3,3,0,"36-45"
+40,Female,Sales,"Sales Executive",13194,High,1,0-2,2,2,1,"36-45"
+47,Male,"Research & Development","Manufacturing Director",5067,Medium,19,10+,3,4,0,"46+"
+36,Male,Sales,"Sales Executive",5079,Medium,7,6-10,4,3,0,"36-45"
+31,Male,"Research & Development","Research Scientist",2321,Low,3,3-5,1,3,1,"26-35"
+33,Male,Sales,Manager,17444,High,10,6-10,3,3,0,"26-35"
+29,Female,"Research & Development","Research Scientist",2404,Low,0,,1,3,1,"26-35"
+33,Female,"Research & Development","Research Scientist",3452,Low,3,3-5,4,3,0,"26-35"
+45,Female,"Research & Development","Laboratory Technician",2270,Low,5,3-5,4,3,0,"36-45"
+50,Male,"Research & Development","Research Director",17399,High,5,3-5,4,2,0,"46+"
+33,Female,"Research & Development","Healthcare Representative",5488,Medium,6,6-10,2,3,0,"26-35"
+41,Male,"Research & Development","Research Director",19419,High,18,10+,3,4,0,"36-45"
+27,Female,"Research & Development","Laboratory Technician",2811,Low,2,0-2,2,3,0,"26-35"
+45,Male,"Research & Development","Laboratory Technician",3633,Medium,9,6-10,1,3,0,"36-45"
+47,Female,Sales,"Sales Executive",4163,Medium,9,6-10,4,3,0,"46+"
+30,Female,"Research & Development","Research Scientist",2132,Low,5,3-5,3,3,1,"26-35"
+50,Male,"Research & Development","Manufacturing Director",13973,High,12,10+,3,3,0,"46+"
+38,Male,"Research & Development","Research Scientist",2684,Low,2,0-2,3,2,0,"36-45"
+46,Male,"Research & Development","Manufacturing Director",10845,High,8,6-10,3,3,0,"46+"
+24,Female,"Research & Development","Manufacturing Director",4377,Medium,4,3-5,3,3,0,"18-25"
+35,Male,"Research & Development","Laboratory Technician",3743,Medium,4,3-5,2,1,1,"26-35"
+31,Female,"Research & Development","Manufacturing Director",4148,Medium,4,3-5,1,3,0,"26-35"
+18,Male,"Research & Development","Research Scientist",1051,Low,0,,4,3,0,""
+54,Female,"Research & Development","Manufacturing Director",10739,High,10,6-10,3,3,0,"46+"
+35,Female,"Research & Development","Healthcare Representative",10388,High,16,10+,3,2,0,"26-35"
+30,Female,"Research & Development","Research Director",11416,High,8,6-10,1,2,0,"26-35"
+20,Female,"Research & Development","Research Scientist",2600,Low,1,0-2,1,3,1,"18-25"
+30,Female,"Research & Development","Laboratory Technician",2422,Low,3,3-5,2,3,1,"26-35"
+26,Male,"Research & Development","Manufacturing Director",5472,Medium,8,6-10,4,3,0,"26-35"
+22,Male,"Research & Development","Laboratory Technician",2451,Low,4,3-5,1,2,0,"18-25"
+48,Male,"Research & Development","Healthcare Representative",4240,Medium,2,0-2,3,3,0,"46+"
+48,Male,"Research & Development","Healthcare Representative",10999,High,15,10+,3,3,0,"46+"
+41,Female,"Research & Development","Manufacturing Director",5003,Medium,2,0-2,3,3,0,"36-45"
+39,Female,"Research & Development","Manufacturing Director",12742,High,21,10+,4,3,0,"36-45"
+27,Female,"Research & Development","Manufacturing Director",4227,Medium,3,3-5,4,3,0,"26-35"
+35,Male,"Research & Development","Laboratory Technician",3917,Medium,3,3-5,4,2,0,"26-35"
+42,Male,Sales,Manager,18303,High,1,0-2,3,4,0,"36-45"
+50,Male,"Research & Development","Laboratory Technician",2380,Low,1,0-2,4,3,0,"46+"
+59,Female,"Research & Development","Manufacturing Director",13726,High,5,3-5,4,3,0,"46+"
+37,Female,"Research & Development","Healthcare Representative",4777,Medium,1,0-2,2,1,1,"36-45"
+55,Male,"Research & Development","Healthcare Representative",6385,Medium,8,6-10,2,3,0,"46+"
+41,Female,"Research & Development","Research Director",19973,High,21,10+,3,3,0,"36-45"
+38,Male,Sales,"Sales Executive",6861,High,1,0-2,4,3,0,"36-45"
+26,Male,Sales,"Sales Executive",4969,Medium,2,0-2,1,3,1,"26-35"
+52,Female,Sales,Manager,19845,High,32,10+,4,3,1,"46+"
+44,Female,Sales,"Sales Executive",13320,High,12,10+,4,3,0,"36-45"
+50,Female,Sales,"Sales Executive",6347,Medium,18,10+,3,3,0,"46+"
+36,Female,"Research & Development","Laboratory Technician",2743,Low,17,10+,1,3,1,"36-45"
+39,Female,"Research & Development","Manufacturing Director",10880,High,21,10+,1,3,0,"36-45"
+33,Female,Sales,"Sales Representative",2342,Low,2,0-2,4,2,0,"26-35"
+45,Female,Sales,Manager,17650,High,9,6-10,4,4,0,"36-45"
+32,Female,"Research & Development","Laboratory Technician",4025,Medium,8,6-10,3,3,0,"26-35"
+34,Male,Sales,"Sales Executive",9725,High,15,10+,4,2,0,"26-35"
+59,Male,Sales,Manager,11904,High,6,6-10,4,1,0,"46+"
+45,Male,"Human Resources","Human Resources",2177,Low,6,6-10,2,3,0,"36-45"
+53,Female,Sales,"Sales Executive",7525,High,15,10+,2,3,0,"46+"
+36,Male,"Research & Development","Laboratory Technician",4834,Medium,1,0-2,3,2,1,"36-45"
+26,Male,"Research & Development","Research Scientist",2042,Low,3,3-5,1,3,1,"26-35"
+34,Female,Sales,"Sales Representative",2220,Low,1,0-2,3,3,0,"26-35"
+28,Male,Sales,"Sales Representative",1052,Low,1,0-2,2,3,0,"26-35"
+38,Male,"Research & Development","Research Scientist",2821,Low,2,0-2,3,3,0,"36-45"
+50,Male,"Research & Development","Research Director",19237,High,8,6-10,3,2,0,"46+"
+37,Female,"Research & Development","Healthcare Representative",4107,Medium,4,3-5,2,2,0,"36-45"
+40,Male,Sales,"Sales Executive",8396,High,7,6-10,1,2,0,"36-45"
+26,Female,"Research & Development","Research Scientist",2007,Low,5,3-5,3,3,0,"26-35"
+46,Male,"Research & Development","Research Director",19627,High,2,0-2,4,3,0,"46+"
+54,Female,Sales,"Sales Executive",10686,High,9,6-10,3,3,0,"46+"
+56,Female,"Research & Development","Research Scientist",2942,Low,5,3-5,3,3,0,"46+"
+36,Female,"Research & Development","Manufacturing Director",8858,High,14,10+,4,2,0,"36-45"
+55,Male,"Research & Development",Manager,16756,High,9,6-10,1,4,0,"46+"
+43,Male,Sales,"Sales Executive",10798,High,1,0-2,4,3,0,"36-45"
+20,Female,Sales,"Sales Representative",2323,Low,2,0-2,4,3,1,"18-25"
+21,Female,"Research & Development","Laboratory Technician",1416,Low,1,0-2,1,2,1,"18-25"
+46,Female,"Research & Development","Research Scientist",4615,Medium,16,10+,1,3,0,"46+"
+51,Male,"Research & Development","Research Scientist",2461,Low,10,6-10,3,4,1,"46+"
+28,Male,"Research & Development","Healthcare Representative",8722,High,10,6-10,1,2,1,"26-35"
+26,Male,"Research & Development","Laboratory Technician",3955,Medium,5,3-5,1,3,0,"26-35"
+30,Male,"Research & Development","Manufacturing Director",9957,High,6,6-10,1,2,0,"26-35"
+41,Female,"Research & Development","Research Scientist",3376,Low,10,6-10,3,3,0,"36-45"
+38,Female,"Research & Development","Healthcare Representative",8823,High,19,10+,3,2,0,"36-45"
+40,Male,"Research & Development","Healthcare Representative",10322,High,11,10+,4,3,0,"36-45"
+27,Male,"Research & Development","Laboratory Technician",4621,Medium,3,3-5,3,3,0,"26-35"
+55,Male,"Research & Development","Manufacturing Director",10976,High,3,3-5,2,3,0,"46+"
+28,Female,"Research & Development","Research Scientist",3660,Medium,8,6-10,3,4,0,"26-35"
+44,Male,"Human Resources","Human Resources",10482,High,20,10+,1,3,1,"36-45"
+33,Male,"Research & Development","Healthcare Representative",7119,High,3,3-5,4,3,0,"26-35"
+35,Male,Sales,"Sales Executive",9582,High,8,6-10,1,3,1,"26-35"
+33,Female,"Research & Development","Research Scientist",4508,Medium,13,10+,3,3,1,"26-35"
+28,Male,"Research & Development","Laboratory Technician",2207,Low,4,3-5,3,2,0,"26-35"
+34,Male,"Research & Development","Healthcare Representative",7756,High,6,6-10,4,2,0,"26-35"
+37,Female,Sales,"Sales Executive",6694,High,1,0-2,4,3,0,"36-45"
+25,Male,"Research & Development","Laboratory Technician",3691,Medium,7,6-10,4,4,1,"18-25"
+26,Male,"Research & Development","Laboratory Technician",2377,Low,1,0-2,3,2,1,"26-35"
+33,Male,"Research & Development","Research Scientist",2313,Low,2,0-2,2,3,1,"26-35"
+42,Male,"Research & Development",Manager,17665,High,22,10+,1,3,0,"36-45"
+28,Male,"Research & Development","Laboratory Technician",2596,Low,1,0-2,2,3,1,"26-35"
+50,Male,Sales,"Sales Executive",4728,Medium,0,,3,3,1,"46+"
+33,Female,Sales,"Sales Executive",4302,Medium,3,3-5,2,3,0,"26-35"
+34,Male,"Research & Development","Research Scientist",2979,Low,0,,4,3,0,"26-35"
+48,Male,"Research & Development",Manager,16885,High,5,3-5,4,2,0,"46+"
+45,Female,Sales,"Sales Executive",5593,Medium,15,10+,3,3,0,"36-45"
+52,Male,"Research & Development","Healthcare Representative",10445,High,8,6-10,2,3,0,"46+"
+38,Male,Sales,"Sales Executive",8740,High,8,6-10,3,3,0,"36-45"
+29,Female,"Research & Development","Research Scientist",2514,Low,7,6-10,4,3,0,"26-35"
+28,Female,"Research & Development","Manufacturing Director",7655,High,9,6-10,2,2,0,"26-35"
+46,Male,Sales,Manager,17465,High,12,10+,3,3,0,"46+"
+38,Male,Sales,"Sales Executive",7351,High,1,0-2,2,3,0,"36-45"
+43,Female,"Research & Development","Manufacturing Director",10820,High,8,6-10,1,3,0,"36-45"
+39,Male,"Research & Development","Healthcare Representative",12169,High,18,10+,4,3,1,"36-45"
+40,Male,"Research & Development","Research Director",19626,High,20,10+,3,4,0,"36-45"
+21,Female,"Research & Development","Research Scientist",2070,Low,2,0-2,2,4,0,"18-25"
+39,Male,"Research & Development","Laboratory Technician",6782,High,5,3-5,2,2,0,"36-45"
+36,Male,"Research & Development","Manufacturing Director",7779,High,11,10+,4,3,0,"36-45"
+31,Male,Sales,"Sales Representative",2791,Low,2,0-2,4,3,0,"26-35"
+28,Male,"Research & Development","Research Scientist",3201,Low,5,3-5,2,1,0,"26-35"
+35,Male,Sales,"Sales Executive",4968,Medium,5,3-5,4,3,0,"26-35"
+49,Male,Sales,"Sales Executive",13120,High,9,6-10,2,3,0,"46+"
+34,Male,"Research & Development","Manufacturing Director",4033,Medium,3,3-5,3,2,0,"26-35"
+29,Female,"Research & Development","Research Scientist",3291,Low,7,6-10,2,2,0,"26-35"
+42,Male,"Research & Development","Laboratory Technician",4272,Medium,1,0-2,4,3,0,"36-45"
+29,Male,"Research & Development","Manufacturing Director",5056,Medium,10,6-10,4,2,0,"26-35"
+38,Male,"Human Resources","Human Resources",2844,Low,7,6-10,3,4,0,"36-45"
+28,Male,"Research & Development","Research Scientist",2703,Low,3,3-5,3,3,0,"26-35"
+18,Male,"Research & Development","Laboratory Technician",1904,Low,0,,3,3,1,""
+33,Female,Sales,"Sales Executive",8224,High,5,3-5,1,3,1,"26-35"
+41,Male,"Research & Development","Laboratory Technician",4766,Medium,1,0-2,4,3,0,"36-45"
+31,Male,"Research & Development","Laboratory Technician",2610,Low,2,0-2,3,2,1,"26-35"
+37,Female,"Research & Development","Healthcare Representative",5731,Medium,6,6-10,4,3,0,"36-45"
+27,Male,"Research & Development","Research Scientist",2539,Low,4,3-5,3,3,0,"26-35"
+34,Female,Sales,"Sales Executive",5714,Medium,6,6-10,3,2,0,"26-35"
+35,Male,"Human Resources","Human Resources",4323,Medium,5,3-5,3,1,0,"26-35"
+29,Female,Sales,"Sales Executive",7336,High,11,10+,1,1,1,"26-35"
+40,Female,"Research & Development","Research Director",13499,High,18,10+,3,2,0,"36-45"
+42,Male,Sales,"Sales Executive",13758,High,21,10+,1,2,1,"36-45"
+42,Male,Sales,"Sales Executive",5155,Medium,6,6-10,1,4,0,"36-45"
+35,Male,"Research & Development","Laboratory Technician",2258,Low,8,6-10,3,3,0,"26-35"
+24,Male,"Research & Development","Laboratory Technician",3597,Low,4,3-5,2,3,0,"18-25"
+28,Female,"Research & Development","Laboratory Technician",2515,Low,1,0-2,4,2,1,"26-35"
+26,Male,"Research & Development","Laboratory Technician",4420,Medium,8,6-10,4,3,0,"26-35"
+30,Male,Sales,"Sales Executive",6578,High,10,6-10,3,3,0,"26-35"
+40,Female,"Research & Development","Research Scientist",4422,Medium,1,0-2,4,1,0,"36-45"
+35,Male,"Research & Development","Manufacturing Director",10274,High,7,6-10,2,4,0,"26-35"
+34,Male,"Research & Development","Healthcare Representative",5343,Medium,13,10+,1,3,0,"26-35"
+35,Male,"Research & Development","Laboratory Technician",2376,Low,2,0-2,4,4,0,"26-35"
+43,Female,Sales,"Sales Executive",5346,Medium,4,3-5,3,2,1,"36-45"
+32,Female,Sales,"Sales Representative",2827,Low,1,0-2,1,3,0,"26-35"
+56,Female,"Research & Development",Manager,19943,High,5,3-5,1,3,0,"46+"
+29,Female,"Research & Development","Laboratory Technician",3131,Low,10,6-10,4,3,0,"26-35"
+19,Male,"Research & Development","Research Scientist",2552,Low,1,0-2,1,3,0,"18-25"
+45,Female,"Research & Development","Research Scientist",4477,Medium,3,3-5,3,2,0,"36-45"
+37,Female,"Research & Development","Manufacturing Director",6474,Medium,14,10+,4,2,0,"36-45"
+20,Male,"Research & Development","Laboratory Technician",3033,Low,2,0-2,3,2,0,"18-25"
+44,Male,"Research & Development","Research Scientist",2936,Low,6,6-10,3,3,1,"36-45"
+53,Female,"Research & Development",Manager,18606,High,7,6-10,3,3,0,"46+"
+29,Female,"Research & Development","Research Scientist",2168,Low,5,3-5,4,2,0,"26-35"
+22,Male,"Research & Development","Research Scientist",2853,Low,0,,4,3,1,"18-25"
+46,Female,Sales,Manager,17048,High,26,10+,1,3,0,"46+"
+44,Male,"Research & Development","Research Scientist",2290,Low,0,,3,3,0,"36-45"
+33,Male,"Human Resources","Human Resources",3600,Low,5,3-5,3,3,0,"26-35"
+41,Male,"Research & Development","Research Scientist",2107,Low,1,0-2,1,1,1,"36-45"
+30,Male,Sales,"Sales Executive",4115,Medium,4,3-5,1,3,0,"26-35"
+40,Male,Sales,"Sales Executive",4327,Medium,0,,2,3,0,"36-45"
+50,Female,"Research & Development",Manager,17856,High,2,0-2,1,3,0,"46+"
+28,Male,"Research & Development","Laboratory Technician",3196,Low,6,6-10,1,3,0,"26-35"
+46,Male,"Research & Development","Research Director",19081,High,4,3-5,2,3,0,"46+"
+35,Male,Sales,"Sales Executive",8966,High,7,6-10,1,3,0,"26-35"
+24,Female,"Research & Development","Laboratory Technician",2210,Low,1,0-2,2,1,1,"18-25"
+33,Female,Sales,"Sales Executive",4539,Medium,10,6-10,3,2,0,"26-35"
+36,Male,"Research & Development","Laboratory Technician",2741,Low,7,6-10,3,3,0,"36-45"
+30,Male,"Research & Development","Laboratory Technician",3491,Low,10,6-10,3,2,0,"26-35"
+44,Male,"Research & Development","Research Scientist",4541,Medium,20,10+,4,3,0,"36-45"
+20,Male,Sales,"Sales Representative",2678,Low,2,0-2,4,3,0,"18-25"
+46,Male,"Research & Development","Manufacturing Director",7379,High,6,6-10,4,2,0,"46+"
+42,Male,"Human Resources","Human Resources",6272,Medium,4,3-5,1,4,0,"36-45"
+60,Male,Sales,"Sales Executive",5220,Medium,11,10+,4,3,0,"46+"
+32,Female,"Research & Development","Laboratory Technician",2743,Low,2,0-2,2,3,0,"26-35"
+32,Female,"Research & Development","Research Scientist",4998,Medium,8,6-10,3,3,0,"26-35"
+36,Female,"Research & Development","Manufacturing Director",10252,High,7,6-10,1,3,0,"36-45"
+33,Male,"Research & Development","Research Scientist",2781,Low,14,10+,4,3,0,"26-35"
+40,Female,Sales,"Sales Executive",6852,High,5,3-5,2,4,0,"36-45"
+25,Male,Sales,"Sales Executive",4950,Medium,4,3-5,4,3,0,"18-25"
+30,Male,"Research & Development","Research Scientist",3579,Low,11,10+,2,3,0,"26-35"
+42,Female,"Research & Development","Research Director",13191,High,1,0-2,1,3,0,"36-45"
+35,Female,Sales,"Sales Executive",10377,High,13,10+,4,2,0,"26-35"
+27,Male,"Research & Development","Research Scientist",2235,Low,9,6-10,1,2,0,"26-35"
+54,Female,"Research & Development","Manufacturing Director",10502,High,5,3-5,3,1,0,"46+"
+44,Female,"Research & Development","Research Scientist",2011,Low,10,6-10,4,3,0,"36-45"
+19,Female,"Research & Development","Research Scientist",1859,Low,1,0-2,2,4,1,"18-25"
+29,Female,"Research & Development","Research Scientist",3760,Medium,3,3-5,4,3,0,"26-35"
+54,Male,"Research & Development","Research Director",17779,High,10,6-10,4,3,0,"46+"
+31,Male,"Research & Development","Healthcare Representative",6833,High,6,6-10,1,2,0,"26-35"
+31,Female,"Research & Development","Healthcare Representative",6812,High,10,6-10,1,3,0,"26-35"
+59,Female,Sales,"Sales Executive",5171,Medium,6,6-10,4,3,0,"46+"
+43,Male,"Research & Development","Research Director",19740,High,8,6-10,4,3,0,"36-45"
+49,Male,"Research & Development",Manager,18711,High,1,0-2,3,4,0,"46+"
+36,Male,"Research & Development","Research Scientist",3692,Medium,11,10+,2,2,0,"36-45"
+48,Male,"Research & Development","Laboratory Technician",2559,Low,1,0-2,2,2,0,"46+"
+27,Male,"Research & Development","Research Scientist",2517,Low,5,3-5,3,3,0,"26-35"
+29,Male,"Research & Development","Healthcare Representative",6623,High,6,6-10,4,3,0,"26-35"
+48,Male,"Research & Development","Research Director",18265,High,1,0-2,4,4,0,"46+"
+29,Female,"Research & Development","Research Director",16124,High,7,6-10,4,2,0,"26-35"
+34,Female,"Research & Development","Research Scientist",2585,Low,1,0-2,3,2,0,"26-35"
+44,Male,Sales,Manager,18213,High,22,10+,2,3,0,"36-45"
+33,Male,Sales,"Sales Executive",8380,High,9,6-10,3,3,0,"26-35"
+19,Female,"Research & Development","Research Scientist",2994,Low,1,0-2,4,3,0,"18-25"
+23,Male,"Research & Development","Research Scientist",1223,Low,1,0-2,3,3,0,"18-25"
+25,Male,Sales,"Sales Representative",1118,Low,1,0-2,4,3,1,"18-25"
+26,Male,"Research & Development","Research Scientist",2875,Low,8,6-10,4,2,0,"26-35"
+45,Female,Sales,Manager,18824,High,24,10+,2,3,1,"36-45"
+55,Male,"Research & Development","Healthcare Representative",13577,High,33,10+,2,3,0,"46+"
+21,Female,"Research & Development","Laboratory Technician",2625,Low,2,0-2,3,1,1,"18-25"
+46,Female,Sales,Manager,18789,High,11,10+,2,3,0,"46+"
+34,Female,Sales,"Sales Executive",4538,Medium,3,3-5,1,3,0,"26-35"
+51,Male,Sales,Manager,19847,High,29,10+,2,2,0,"46+"
+59,Male,"Research & Development","Manufacturing Director",10512,High,9,6-10,4,2,0,"46+"
+34,Female,"Research & Development","Laboratory Technician",4444,Medium,11,10+,2,4,0,"26-35"
+28,Male,"Research & Development","Laboratory Technician",2154,Low,4,3-5,3,2,0,"26-35"
+44,Male,"Research & Development",Manager,19190,High,25,10+,1,2,0,"36-45"
+34,Male,"Human Resources","Human Resources",4490,Medium,10,6-10,2,4,0,"26-35"
+35,Male,"Research & Development","Research Scientist",3506,Low,3,3-5,3,3,0,"26-35"
+42,Female,"Research & Development","Research Scientist",2372,Low,1,0-2,2,3,0,"36-45"
+43,Female,Sales,"Sales Executive",10231,High,21,10+,4,4,0,"36-45"
+36,Female,"Research & Development","Manufacturing Director",5410,Medium,16,10+,2,3,0,"36-45"
+44,Female,"Research & Development","Healthcare Representative",7978,High,10,6-10,4,3,1,"36-45"
+28,Male,"Research & Development","Laboratory Technician",3867,Medium,2,0-2,4,3,0,"26-35"
+51,Female,"Research & Development","Laboratory Technician",2838,Low,7,6-10,3,2,0,"46+"
+30,Female,"Research & Development","Manufacturing Director",4695,Medium,8,6-10,3,3,0,"26-35"
+29,Female,"Research & Development","Laboratory Technician",3339,Low,7,6-10,3,3,1,"26-35"
+28,Male,"Research & Development","Research Scientist",2080,Low,3,3-5,1,2,0,"26-35"
+25,Female,"Research & Development","Research Scientist",2096,Low,2,0-2,2,2,0,"18-25"
+32,Male,Sales,"Sales Executive",6209,Medium,10,6-10,4,4,0,"26-35"
+45,Female,"Research & Development",Manager,18061,High,0,,2,3,0,"36-45"
+39,Female,"Research & Development",Manager,17123,High,19,10+,2,3,0,"36-45"
+58,Male,"Research & Development","Research Scientist",2372,Low,2,0-2,3,3,0,"46+"
+32,Male,"Research & Development","Laboratory Technician",4883,Medium,10,6-10,3,3,1,"26-35"
+39,Male,"Research & Development","Research Scientist",3904,Medium,5,3-5,1,3,1,"36-45"
+30,Female,"Research & Development","Laboratory Technician",4627,Medium,9,6-10,4,3,0,"26-35"
+36,Female,"Research & Development","Healthcare Representative",7094,High,7,6-10,3,3,0,"36-45"
+46,Female,"Human Resources","Human Resources",3423,Low,7,6-10,1,4,0,"46+"
+28,Female,"Research & Development","Laboratory Technician",6674,High,9,6-10,4,3,0,"26-35"
+50,Female,"Research & Development","Research Director",16880,High,3,3-5,1,3,0,"46+"
+40,Male,Sales,"Sales Executive",9094,High,5,3-5,2,3,1,"36-45"
+52,Male,Sales,"Sales Executive",8446,High,8,6-10,2,2,1,"46+"
+30,Female,"Research & Development",Manager,11916,High,9,6-10,1,3,0,"26-35"
+39,Male,"Research & Development","Manufacturing Director",4534,Medium,8,6-10,3,3,0,"36-45"
+31,Female,Sales,"Sales Executive",9852,High,10,6-10,3,2,0,"26-35"
+41,Male,Sales,"Sales Executive",6151,Medium,19,10+,2,3,0,"36-45"
+31,Female,Sales,"Sales Representative",2302,Low,3,3-5,2,4,1,"26-35"
+44,Male,"Research & Development","Laboratory Technician",2362,Low,3,3-5,1,4,1,"36-45"
+42,Male,"Research & Development",Manager,17861,High,20,10+,3,2,0,"36-45"
+55,Female,"Research & Development",Manager,19187,High,19,10+,3,3,0,"46+"
+56,Male,"Human Resources",Manager,19717,High,7,6-10,2,3,0,"46+"
+40,Male,"Research & Development","Research Scientist",3544,Low,4,3-5,3,3,0,"36-45"
+34,Male,"Research & Development","Healthcare Representative",8500,High,9,6-10,4,2,0,"26-35"
+40,Male,"Research & Development","Research Scientist",4661,Medium,9,6-10,4,3,0,"36-45"
+41,Female,Sales,"Sales Executive",4103,Medium,9,6-10,1,3,0,"36-45"
+35,Male,"Research & Development","Research Scientist",4249,Medium,9,6-10,3,3,0,"26-35"
+51,Male,"Human Resources",Manager,14026,High,33,10+,2,3,0,"46+"
+38,Female,Sales,"Sales Executive",6893,High,7,6-10,1,3,0,"36-45"
+34,Female,Sales,"Sales Executive",6125,Medium,10,6-10,1,4,0,"26-35"
+25,Male,"Research & Development","Laboratory Technician",3669,Medium,3,3-5,4,2,0,"18-25"
+58,Female,"Research & Development","Manufacturing Director",10008,High,10,6-10,1,2,1,"46+"
+40,Male,"Research & Development","Laboratory Technician",2387,Low,4,3-5,2,3,0,"36-45"
+36,Female,Sales,"Sales Executive",4639,Medium,15,10+,1,2,0,"36-45"
+48,Male,"Research & Development","Manufacturing Director",7898,High,10,6-10,4,3,0,"46+"
+27,Female,Sales,"Sales Representative",2534,Low,1,0-2,4,3,0,"26-35"
+51,Female,"Research & Development","Manufacturing Director",13142,High,5,3-5,2,2,0,"46+"
+18,Female,"Research & Development","Laboratory Technician",1611,Low,0,,4,4,0,""
+35,Female,"Research & Development","Laboratory Technician",5363,Medium,9,6-10,4,3,0,"26-35"
+27,Male,Sales,"Sales Executive",5071,Medium,6,6-10,4,3,0,"26-35"
+55,Male,Sales,"Sales Executive",13695,High,19,10+,3,2,1,"46+"
+56,Male,"Research & Development","Manufacturing Director",13402,High,19,10+,2,3,0,"46+"
+34,Female,"Research & Development","Research Scientist",2029,Low,5,3-5,3,3,0,"26-35"
+40,Female,"Research & Development","Healthcare Representative",6377,Medium,12,10+,3,3,0,"36-45"
+34,Male,"Research & Development","Laboratory Technician",5429,Medium,8,6-10,3,3,0,"26-35"
+31,Female,Sales,"Sales Representative",2785,Low,1,0-2,4,4,1,"26-35"
+35,Female,Sales,"Sales Executive",4614,Medium,4,3-5,3,2,1,"26-35"
+38,Male,"Research & Development","Research Scientist",2610,Low,4,3-5,3,3,0,"36-45"
+34,Female,"Research & Development","Healthcare Representative",6687,High,14,10+,4,4,0,"26-35"
+28,Male,Sales,"Sales Executive",4724,Medium,5,3-5,1,3,0,"26-35"
+31,Male,"Research & Development","Manufacturing Director",6179,Medium,10,6-10,3,2,1,"26-35"
+39,Male,Sales,"Sales Executive",6120,Medium,5,3-5,4,4,0,"36-45"
+51,Male,Sales,"Sales Executive",10596,High,4,3-5,2,3,0,"46+"
+41,Female,"Research & Development","Research Scientist",5467,Medium,6,6-10,4,2,0,"36-45"
+37,Male,"Research & Development","Research Scientist",2996,Low,6,6-10,3,3,0,"36-45"
+33,Male,Sales,"Sales Executive",9998,High,5,3-5,4,4,0,"26-35"
+32,Male,Sales,"Sales Executive",4078,Medium,3,3-5,2,2,0,"26-35"
+39,Male,"Research & Development","Healthcare Representative",10920,High,6,6-10,3,3,0,"36-45"
+25,Male,Sales,"Sales Executive",6232,Medium,3,3-5,3,2,0,"18-25"
+52,Female,"Research & Development","Manufacturing Director",13247,High,5,3-5,3,2,0,"46+"
+43,Female,"Research & Development","Research Scientist",4081,Medium,20,10+,3,1,0,"36-45"
+27,Female,Sales,"Sales Executive",5769,Medium,6,6-10,4,3,0,"26-35"
+27,Female,"Research & Development","Research Scientist",2394,Low,8,6-10,3,3,1,"26-35"
+26,Male,"Research & Development","Research Scientist",3904,Medium,4,3-5,4,3,0,"26-35"
+42,Female,"Human Resources",Manager,16799,High,20,10+,1,3,0,"36-45"
